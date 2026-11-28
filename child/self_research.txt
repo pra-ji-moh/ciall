@@ -1143,3 +1143,8 @@
 
 2026-11-28 08:06  (building itself: one generation)
   from version 73 it made a version it had already made (combined 73 and 81); it tries again next time
+
+2026-11-28 18:32  (building itself: one generation)
+  from version 61 (one of 12 still standing) it made version 180: combined 61 and 72
+  development games, two seeds averaged: 2.5 levels, 0.289% (its parent: 11.5, 0.730%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is

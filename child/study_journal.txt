@@ -11003,3 +11003,76 @@ practice, with what study found against without:
   tr87   without: 0 levels, 63 unaccounted, right 292/294  |  with: 0 levels, 43 unaccounted, right 281/283
   re86   without: 0 levels, 58 unaccounted, right 863/872  |  with: 0 levels, 52 unaccounted, right 862/870
 
+== study, 2026-11-28 17:19: 715 cases it could not account for in play, from 7 games
+
+families of fact, and how many cases each accounts for:
+  touch     1   (usable in play)
+  nth      17   (usable in play)
+  level     0   (usable in play)
+  ahead    46   (usable in play)
+  cycle     5   (usable in play)
+  near     35   (study only: a word it wants)
+  line     32   (study only: a word it wants)
+  size     27   (study only: a word it wants)
+  many     44   (study only: a word it wants)
+accounted for: 116 of 715; still with no account: 599
+
+how hard each game is (bits of evidence it could not account for) and practice given:
+  cn04    615.1 bits, 200 cases, 4 newly playable, 2 practice runs
+  re86    601.4 bits, 162 cases, 13 newly playable, 2 practice runs
+  dc22    528.5 bits, 157 cases, 31 newly playable, 2 practice runs
+  ft09    232.6 bits, 75 cases, 1 newly playable, 1 practice runs
+  tr87    176.9 bits, 43 cases, 6 newly playable, 1 practice runs
+  ar25    169.1 bits, 42 cases, 6 newly playable, 1 practice runs
+  g50t    121.7 bits, 36 cases, 0 newly playable, 0 practice runs
+
+reading: 10 questions
+  50 new sources
+
+what it read and was told, and whether its own sightings bore it out:
+  WANT:follow            cannot test: I do not have a word for it     (28 suggestions, e.g. Playing a 2D Game Indefinitely using NEA)
+  ahead                  borne out: accounts for 46 cases             (26 suggestions, e.g. Playing a 2D Game Indefinitely using NEA)
+  cycle                  borne out: accounts for 5 cases              (11 suggestions, e.g. Lights Out (game))
+  WANT:becomes-size      cannot test: I do not have a word for it     (5 suggestions, e.g. Random Walk Learning and the Pac-Man Att)
+  line                   borne out: accounts for 32 cases             (3 suggestions, e.g. Monge-Ampère of Pac-Man)
+  touch                  borne out: accounts for 1 cases              (2 suggestions, e.g. Ms. Pac-Man)
+  WANT:merge-split       cannot test: I do not have a word for it     (2 suggestions, e.g. Orbitals (video game))
+  near                   borne out: accounts for 35 cases             (1 suggestions, e.g. Lights Out (game))
+  WANT:appears           cannot test: I do not have a word for it     (1 suggestions, e.g. Ms. Pac-Man)
+  nth                    borne out: accounts for 17 cases             (1 suggestions, e.g. Random Walk Learning and the Pac-Man Att)
+
+holding in play from now: touch, nth, level, misread, ahead, cycle
+
+by kind of sense: cases its words account for / words it wants / cases nothing reaches:
+  space             81 / near                                   / 295
+  number            71 / size, many                             /   0
+  body               0 / -                                      /   0
+  time              22 / -                                      /   0
+  pattern           32 / line                                   /   0
+  others             1 / follow, appears                        /  13
+  transformation     0 / becomes-size, merge-split              / 291   <- a sense it lacks
+
+why, case by case (the first few):
+  colour 10, act 4, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 14 times, it turns on whether colour 5 was right to the left of it: if so, it would do any of 2 things; if not, it would stay where it is. I hold this because every one of the 14 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 1, in ar25: it changed size. In play I had no rule that says so. Studying the 19 times, it turns on whether it was at least 108 cells big: if so, it would do any of 145 things; if not, it would do any of 2 things. I hold this because every one of the 19 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 4, act 4, in ar25: it moved 0 down and -3 across. In play I had no rule that says so. Studying the 16 times, it turns on whether colour 5 was within 3 cells of it: if so, it would go; if not, it would do any of 2 things. I hold this because every one of the 16 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 2, in ar25: it changed size. In play I had no rule that says so. Studying the 22 times, it turns on whether colour 5 was right above it: if so, it would do any of 2 things; if not, it would do any of 139 things. I hold this because every one of the 22 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 4, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 21 times, it turns on whether colour 5 was right to the left of it: if so, it would do any of 2 things; if not, it would do any of 256 things. I hold this because every one of the 21 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 2, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 5 times, it turns on whether colour 5 was right above it: if so, it would do any of 2 things; if not, it would do any of 143 things. I hold this because every one of the 5 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 7, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 5 times, it turns on whether colour 5 was right above it: if so, it would do any of 126 things; if not, it would do any of 2 things. I hold this because every one of the 5 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 3, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 31 times, it turns on whether colour 4 was right to the left of it: if so, it would do any of 2 things; if not, it would do any of 256 things. I hold this because every one of the 31 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 8, act 3, in cn04: it stayed where it was. In play I had no rule that says so. Studying the 19 times, it turns on whether colour 0 was right to the right of it: if so, it would do any of 4 things; if not, it would do any of 21 things. I hold this because every one of the 19 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 0, act 3, in cn04: it moved 0 down and -3 across. In play I had no rule that says so. Studying the 9 times, it turns on whether colour 8 was right to the left of it: if so, it would do any of 4 things; if not, it would stay where it is. I hold this because every one of the 9 sightings agrees with it, and the idea was suggested by library (Playing a 2D Game Indefinitely using NEAT and Rein). The first time that fact holds and it does something else, I drop it.
+  colour 0, act 6, in cn04: it stayed where it was. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 59 times: something unseen changed then: if so, it would stay where it is; if not, it would do any of 2 things. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 12, act 6, in cn04: it stayed where it was. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 62 times: something unseen changed then: if so, it would stay where it is; if not, it would do any of 2 things. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 0, act 4, in ar25: it moved -3 down and -3 across, and no fact in any family I have splits the 14 times. I need a word I do not have.
+  colour 0, act 7, in ar25: it stayed where it was, and no fact in any family I have splits the 18 times. I need a word I do not have.
+  colour 4, act 7, in ar25: it moved -3 down and 0 across, and no fact in any family I have splits the 3 times. I need a word I do not have.
+  colour 0, act 3, in ar25: it moved 0 down and -6 across, and no fact in any family I have splits the 48 times. I need a word I do not have.
+  colour 4, act 7, in ar25: it moved -3 down and 0 across, and no fact in any family I have splits the 6 times. I need a word I do not have.
+
+
+practice, with what study found against without:
+  cn04   without: 0 levels, 49 unaccounted, right 127/127  |  with: 0 levels, 35 unaccounted, right 127/127
+  re86   without: 0 levels, 58 unaccounted, right 863/872  |  with: 0 levels, 43 unaccounted, right 971/978
+
