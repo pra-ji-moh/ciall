@@ -1148,3 +1148,8 @@
   from version 61 (one of 12 still standing) it made version 180: combined 61 and 72
   development games, two seeds averaged: 2.5 levels, 0.289% (its parent: 11.5, 0.730%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-11-28 23:13  (building itself: one generation)
+  from version 164 (one of 12 still standing) it made version 181: combined 164 and 69
+  development games, two seeds averaged: 0.5 levels, 0.005% (its parent: 3.0, 0.929%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
