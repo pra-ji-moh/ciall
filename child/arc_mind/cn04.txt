@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 200
+runs 201
 best 1
 mask 0 0 0
 mask 0 1 0
@@ -2555,9 +2555,6 @@ mask 41 34 0
 mask 41 35 0
 mask 41 36 0
 mask 41 37 0
-mask 41 38 0
-mask 41 39 0
-mask 41 40 0
 mask 41 50 0
 mask 41 51 0
 mask 41 52 0
@@ -2610,9 +2607,6 @@ mask 42 34 0
 mask 42 35 0
 mask 42 36 0
 mask 42 37 0
-mask 42 38 0
-mask 42 39 0
-mask 42 40 0
 mask 42 50 0
 mask 42 51 0
 mask 42 52 0
@@ -2665,9 +2659,6 @@ mask 43 34 0
 mask 43 35 0
 mask 43 36 0
 mask 43 37 0
-mask 43 38 0
-mask 43 39 0
-mask 43 40 0
 mask 43 50 0
 mask 43 51 0
 mask 43 52 0
@@ -3908,12 +3899,12 @@ mask 63 60 0
 mask 63 61 0
 mask 63 62 0
 mask 63 63 0
-colour 0 34150 1472 0
-shift 1 0 -81 0 1
-shift 2 0 81 0 1
-shift 3 0 135 -81 1
+colour 0 34248 1507 0
+shift 1 0 -189 0 6
+shift 2 0 189 0 9
+shift 3 0 0 -27 2
 shift 4 0 0 27 1
-shift 5 0 0 -81 1
+shift 5 0 -108 27 1
 colour 1 0 0 0
 colour 2 0 0 0
 colour 3 0 0 0
@@ -3921,19 +3912,19 @@ colour 4 0 0 0
 colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
-colour 8 36279 6 0
-shift 1 8 -54 0 1
+colour 8 36484 6 0
+shift 1 8 -27 0 3
 shift 2 8 27 0 5
-shift 3 8 0 -27 3
-shift 4 8 0 27 3
-shift 5 8 -108 -27 1
+shift 3 8 0 -27 7
+shift 4 8 0 27 2
+shift 5 8 -54 54 1
 colour 9 0 22 0
-colour 10 31587 4771 0
-shift 1 10 81 0 1
-shift 2 10 -81 0 1
-shift 3 10 54 -54 1
-shift 4 10 0 -54 1
-shift 5 10 -81 -54 1
+colour 10 31681 4875 0
+shift 1 10 216 0 4
+shift 2 10 -216 0 7
+shift 3 10 -54 -54 1
+shift 4 10 54 54 1
+shift 5 10 189 162 1
 colour 11 2 78 0
 shift 2 11 54 0 1
 shift 4 11 27 -27 1
@@ -3951,7 +3942,7 @@ shift 3 14 -54 81 27
 shift 4 14 54 -81 27
 shift 5 14 -135 -27 1
 colour 15 0 1 0
-onto 5693 0 3
+onto 5832 0 6
 kind 11309 1 1
 kind 5359 1 1
 kind 536870917 1 1
@@ -3968,7 +3959,7 @@ kind 8321 1 1
 kind 2092 1 1
 kind 5455 1 1
 kind 2239 1 1
-kind 8369 1 0
+kind 8369 1 1
 kind 536870914 1 1
 kind 11311 1 1
 kind 2140 1 1
@@ -3986,7 +3977,7 @@ kind 11407 1 1
 kind 5211 1 0
 kind 5249 1 1
 kind 8333 1 1
-kind 2383 1 0
+kind 2383 1 1
 kind 536870916 1 1
 kind 8513 1 1
 kind 5297 1 1
@@ -4015,7 +4006,7 @@ kind 14465 1 1
 kind 2177 1 1
 kind 5261 1 1
 kind 5403 1 0
-kind 5441 1 0
+kind 5441 1 1
 kind 8383 1 1
 kind 2187 1 0
 kind 11500 1 1
@@ -4028,6 +4019,7 @@ kind 14381 1 1
 kind 8431 1 1
 kind 2235 1 0
 kind 14561 1 1
+kind 5215 1 1
 kind 5357 1 1
 kind 536870915 1 1
 kind 14429 1 1
@@ -4041,6 +4033,7 @@ kind 5164 1 1
 kind 14477 1 1
 kind 2189 1 1
 kind 8527 1 1
+kind 2369 1 1
 kind 5311 1 1
 kind 2095 1 1
 kind 14525 1 1
