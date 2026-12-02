@@ -1168,3 +1168,8 @@
   from version 69 (one of 12 still standing) it made version 184: SELF_TICK_MAX 8u->4u; SELF_OFF_CURIOUS 1->0; SELF_OFF_PANELS 0->1
   development games, two seeds averaged: 0.5 levels, 0.000% (its parent: 14.5, 0.715%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-02 06:22  (building itself: one generation)
+  from version 80 (one of 12 still standing) it made version 185: combined 80 and 164
+  development games, two seeds averaged: 3.5 levels, 0.310% (its parent: 13.5, 0.717%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
