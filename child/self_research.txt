@@ -1183,3 +1183,6 @@
   from version 80 (one of 12 still standing) it made version 187: combined 80 and 76
   development games, two seeds averaged: 2.0 levels, 0.887% (its parent: 13.5, 0.717%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-04 23:13  (building itself: one generation)
+  from version 69 it made a version it had already made (combined 69 and 71); it tries again next time
