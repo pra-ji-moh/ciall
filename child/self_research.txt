@@ -1173,3 +1173,8 @@
   from version 80 (one of 12 still standing) it made version 185: combined 80 and 164
   development games, two seeds averaged: 3.5 levels, 0.310% (its parent: 13.5, 0.717%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-04 06:57  (building itself: one generation)
+  from version 73 (one of 12 still standing) it made version 186: SELF_MATCH_WEIGHT 8.0->0.0; SELF_OFF_RECALL 0->1; SELF_OFF_THEORY 1->0
+  development games, two seeds averaged: 1.0 levels, 0.003% (its parent: 13.5, 0.717%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
