@@ -1,26 +1,25 @@
-# the edge of the child's language, 2026-12-07 04:14
+# the edge of the child's language, 2026-12-07 15:42
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           89 | near | 505
-#   number          130 | size, many | 0
+#   space           32 | near | 112
+#   number          62 | size, many | 0
 #   body            0 | - | 0
-#   time            55 | - | 0
-#   pattern         65 | line | 0
-#   others          13 | follow, appears | 43
-#   transformation  0 | becomes-size, merge-split, becomes-colour | 430
+#   time            20 | - | 0
+#   pattern         34 | line | 0
+#   others          2 | follow, appears | 12
+#   transformation  0 | becomes-size, merge-split | 75
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 1 times (library); I have no word to test it with
-becomes-colour	suggested 1 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
-follow	suggested 29 times (library); I have no word to test it with
-line	accounts for 65 cases in study, but cannot be held in play yet
-many	accounts for 88 cases in study, but cannot be held in play yet
+follow	suggested 31 times (library); I have no word to test it with
+line	accounts for 34 cases in study, but cannot be held in play yet
+many	accounts for 40 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 73 cases in study, but cannot be held in play yet
-size	accounts for 42 cases in study, but cannot be held in play yet
+near	accounts for 30 cases in study, but cannot be held in play yet
+size	accounts for 22 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	436 cases
-unreached:size	411 cases
-unreached:moved	69 cases
-unreached:gone	43 cases
-unreached:colour	13 cases
-unreached:other	6 cases
+unreached:stayed	79 cases
+unreached:size	72 cases
+unreached:moved	33 cases
+unreached:gone	12 cases
+unreached:colour	2 cases
+unreached:other	1 cases
