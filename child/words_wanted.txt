@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-07 15:42
+# the edge of the child's language, 2026-12-08 05:20
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           32 | near | 112
-#   number          62 | size, many | 0
+#   space           49 | near | 211
+#   number          78 | size, many | 0
 #   body            0 | - | 0
-#   time            20 | - | 0
-#   pattern         34 | line | 0
-#   others          2 | follow, appears | 12
-#   transformation  0 | becomes-size, merge-split | 75
+#   time            31 | - | 0
+#   pattern         43 | line | 0
+#   others          5 | follow, appears | 14
+#   transformation  0 | becomes-size, merge-split | 186
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 1 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
-follow	suggested 31 times (library); I have no word to test it with
-line	accounts for 34 cases in study, but cannot be held in play yet
-many	accounts for 40 cases in study, but cannot be held in play yet
+follow	suggested 29 times (library); I have no word to test it with
+line	accounts for 43 cases in study, but cannot be held in play yet
+many	accounts for 50 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 30 cases in study, but cannot be held in play yet
-size	accounts for 22 cases in study, but cannot be held in play yet
+near	accounts for 44 cases in study, but cannot be held in play yet
+size	accounts for 28 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	79 cases
-unreached:size	72 cases
-unreached:moved	33 cases
-unreached:gone	12 cases
+unreached:size	182 cases
+unreached:stayed	179 cases
+unreached:moved	32 cases
+unreached:gone	14 cases
 unreached:colour	2 cases
-unreached:other	1 cases
+unreached:other	2 cases

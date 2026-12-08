@@ -1197,3 +1197,8 @@
   from version 164 (one of 12 still standing) it made version 188: SELF_BOLD 1->0; SELF_OFF_STOOD 0->1
   development games, two seeds averaged: 0.5 levels, 0.000% (its parent: 3.0, 0.929%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-08 05:57  (building itself: one generation)
+  from version 71 (one of 12 still standing) it made version 189: SELF_SKIP_TAU 0.75->1.01; SELF_MATCH_WEIGHT 8.0->16.0; SELF_OFF_RECALL 0->1
+  development games, two seeds averaged: 2.0 levels, 0.124% (its parent: 14.5, 0.715%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
