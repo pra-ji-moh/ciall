@@ -1,6 +1,18 @@
 ciall-explorer-mind 1
-runs 240
+runs 241
 best 0
+mask 12 20 0
+mask 12 21 0
+mask 12 22 0
+mask 12 23 0
+mask 13 20 0
+mask 13 23 0
+mask 14 20 0
+mask 14 23 0
+mask 15 20 0
+mask 15 21 0
+mask 15 22 0
+mask 15 23 0
 mask 24 44 0
 mask 24 45 0
 mask 24 46 0
@@ -18,8 +30,12 @@ mask 28 17 0
 mask 28 18 0
 mask 28 19 0
 mask 29 16 0
+mask 29 17 0
+mask 29 18 0
 mask 29 19 0
 mask 30 16 0
+mask 30 17 0
+mask 30 18 0
 mask 30 19 0
 mask 31 16 0
 mask 31 17 0
@@ -30,29 +46,13 @@ mask 36 33 0
 mask 36 34 0
 mask 36 35 0
 mask 37 32 0
-mask 37 33 0
-mask 37 34 0
 mask 37 35 0
 mask 38 32 0
-mask 38 33 0
-mask 38 34 0
 mask 38 35 0
 mask 39 32 0
 mask 39 33 0
 mask 39 34 0
 mask 39 35 0
-mask 40 32 0
-mask 40 33 0
-mask 40 34 0
-mask 40 35 0
-mask 41 32 0
-mask 41 35 0
-mask 42 32 0
-mask 42 35 0
-mask 43 32 0
-mask 43 33 0
-mask 43 34 0
-mask 43 35 0
 mask 63 0 0
 mask 63 1 0
 mask 63 2 0
@@ -117,17 +117,17 @@ mask 63 60 0
 mask 63 61 0
 mask 63 62 0
 mask 63 63 0
-colour 0 130962 9669 0
-shift 1 0 -16 0 1
-shift 2 0 22 6 1
-shift 3 0 6 -22 1
+colour 0 132382 9774 0
+shift 1 0 -22 -6 1
+shift 2 0 28 0 2
+shift 3 0 0 -16 1
 shift 4 0 6 22 1
-colour 1 130081 80592 0
-shift 1 1 64 0 43
-shift 2 1 -64 0 34
-shift 3 1 0 64 13
-shift 4 1 0 -64 8
-colour 2 7 953 0
+colour 1 131471 81302 0
+shift 1 1 64 0 9
+shift 2 1 -64 0 14
+shift 3 1 0 64 23
+shift 4 1 0 -64 14
+colour 2 7 961 0
 shift 3 2 0 42 4
 shift 4 2 0 -42 3
 colour 3 10 0 0
@@ -144,22 +144,22 @@ colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
 colour 8 0 0 0
-colour 9 10257 3128 0
-shift 1 9 -16 0 2306
-shift 2 9 16 0 2878
-shift 3 9 0 -16 14
-shift 4 9 0 16 109
+colour 9 10280 3140 0
+shift 1 9 -16 0 2313
+shift 2 9 16 0 2885
+shift 3 9 0 -16 20
+shift 4 9 0 16 112
 colour 10 0 0 0
 colour 11 0 0 0
 colour 12 0 0 0
 colour 13 0 0 0
-colour 14 139895 0 0
-shift 1 14 -48 0 1
-shift 2 14 42 -6 1
-shift 3 14 -6 -42 1
+colour 14 141362 0 0
+shift 1 14 -42 6 1
+shift 2 14 36 0 2
+shift 3 14 0 -48 1
 shift 4 14 -6 42 1
 colour 15 0 0 0
-onto 83721 0 3
+onto 84443 0 3
 kind 536870917 1 1
 kind 536870914 1 1
 kind 536870916 1 1

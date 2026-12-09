@@ -1207,3 +1207,6 @@
   from version 61 (one of 12 still standing) it made version 190: SELF_OFF_RESTLESS 0->1
   development games, two seeds averaged: 3.0 levels, 0.363% (its parent: 11.5, 0.730%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-09 03:29  (building itself: one generation)
+  from version 73 it made a version it had already made (combined 73 and 78); it tries again next time
