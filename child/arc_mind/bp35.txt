@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 234
+runs 235
 best 2
 mask 0 0 0
 mask 0 1 0
@@ -196,25 +196,21 @@ mask 4 9 0
 mask 4 10 0
 mask 4 11 0
 mask 4 12 0
-mask 4 13 0
 mask 4 14 0
 mask 4 15 0
 mask 4 16 0
 mask 4 17 0
 mask 4 18 0
-mask 4 19 0
 mask 4 20 0
 mask 4 21 0
 mask 4 22 0
 mask 4 23 0
 mask 4 24 0
-mask 4 25 0
 mask 4 26 0
 mask 4 27 0
 mask 4 28 0
 mask 4 29 0
 mask 4 30 0
-mask 4 31 0
 mask 4 32 0
 mask 4 33 0
 mask 4 34 0
@@ -242,25 +238,21 @@ mask 5 12 0
 mask 5 13 0
 mask 5 14 0
 mask 5 15 0
-mask 5 16 0
 mask 5 17 0
 mask 5 18 0
 mask 5 19 0
 mask 5 20 0
 mask 5 21 0
-mask 5 22 0
 mask 5 23 0
 mask 5 24 0
 mask 5 25 0
 mask 5 26 0
 mask 5 27 0
-mask 5 28 0
 mask 5 29 0
 mask 5 30 0
 mask 5 31 0
 mask 5 32 0
 mask 5 33 0
-mask 5 34 0
 mask 5 35 0
 mask 5 36 0
 mask 5 54 0
@@ -349,7 +341,6 @@ mask 7 28 0
 mask 7 29 0
 mask 7 30 0
 mask 7 31 0
-mask 7 32 0
 mask 7 33 0
 mask 7 34 0
 mask 7 35 0
@@ -618,6 +609,7 @@ mask 13 28 0
 mask 13 29 0
 mask 13 30 0
 mask 13 31 0
+mask 13 32 0
 mask 13 33 0
 mask 13 34 0
 mask 13 35 0
@@ -753,6 +745,7 @@ mask 16 27 0
 mask 16 28 0
 mask 16 29 0
 mask 16 30 0
+mask 16 31 0
 mask 16 32 0
 mask 16 33 0
 mask 16 34 0
@@ -1655,6 +1648,7 @@ mask 41 12 0
 mask 41 20 0
 mask 41 21 0
 mask 41 22 0
+mask 41 23 0
 mask 41 54 0
 mask 41 55 0
 mask 41 56 0
@@ -2185,39 +2179,39 @@ shift 3 3 305 25 1
 shift 4 3 233 25 1
 shift 7 3 -305 -25 1
 colour 4 0 0 0
-colour 5 5156 46 37
-shift 3 5 0 -90 171
-shift 4 5 0 90 137
+colour 5 5182 46 38
+shift 3 5 0 -90 179
+shift 4 5 0 90 155
 shift 7 5 0 -90 1
 colour 6 0 0 0
-colour 7 45 0 37
+colour 7 46 0 38
 shift 3 7 90 0 1
-shift 4 7 90 0 43
+shift 4 7 90 0 44
 shift 7 7 -90 0 1
 colour 8 0 0 0
-colour 9 6900 0 0
+colour 9 6940 0 0
 shift 3 9 0 -32 2
 shift 4 9 0 36 1
 shift 7 9 0 -36 1
-colour 10 5156 3230 0
-shift 3 10 0 138 171
-shift 4 10 0 -138 137
+colour 10 5182 3250 0
+shift 3 10 0 138 179
+shift 4 10 0 -138 155
 shift 7 10 0 138 1
-colour 11 6833 0 0
+colour 11 6872 0 0
 shift 3 11 0 -16 2
 shift 4 11 0 12 1
 shift 7 11 0 -12 1
 colour 12 0 0 0
 colour 13 0 0 0
-colour 14 65 83 0
+colour 14 66 83 0
 shift 3 14 1008 0 1
-shift 4 14 1008 0 1
+shift 4 14 756 0 1
 shift 7 14 -1512 0 1
 colour 15 183 0 0
 shift 3 15 216 0 39
 shift 4 15 216 0 26
 shift 7 15 -216 0 34
-onto 3343 37 6
+onto 3363 38 5
 family-here ONTO 1
 family ONTO_R 1
 kind 44006 1 0

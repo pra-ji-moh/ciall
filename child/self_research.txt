@@ -1213,3 +1213,8 @@
 
 2026-12-09 17:18  (building itself: one generation)
   from version 72 it made a version it had already made (combined 72 and 78); it tries again next time
+
+2026-12-10 08:13  (building itself: one generation)
+  from version 73 (one of 12 still standing) it made version 191: SELF_BODY_VOTES 3u->2u; SELF_OFF_REACH 0->1
+  development games, two seeds averaged: 1.5 levels, 0.012% (its parent: 13.5, 0.717%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
