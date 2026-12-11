@@ -1218,3 +1218,8 @@
   from version 73 (one of 12 still standing) it made version 191: SELF_BODY_VOTES 3u->2u; SELF_OFF_REACH 0->1
   development games, two seeds averaged: 1.5 levels, 0.012% (its parent: 13.5, 0.717%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-11 01:30  (building itself: one generation)
+  from version 73 (one of 12 still standing) it made version 192: combined 73 and 71
+  development games, two seeds averaged: 3.5 levels, 0.013% (its parent: 13.5, 0.717%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
