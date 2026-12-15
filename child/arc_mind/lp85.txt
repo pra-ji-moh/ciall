@@ -1,6 +1,6 @@
 ciall-explorer-mind 1
-runs 200
-best 1
+runs 201
+best 2
 mask 0 0 0
 mask 1 0 0
 mask 2 0 0
@@ -21,17 +21,37 @@ mask 16 0 0
 mask 17 0 0
 mask 18 0 0
 mask 19 0 0
+mask 19 21 0
+mask 19 22 0
+mask 19 24 0
+mask 19 25 0
+mask 19 27 0
+mask 19 28 0
 mask 20 0 0
+mask 20 21 0
+mask 20 22 0
+mask 20 24 0
+mask 20 25 0
+mask 20 27 0
+mask 20 28 0
 mask 21 0 0
 mask 22 0 0
+mask 22 18 0
+mask 22 19 0
 mask 23 0 0
+mask 23 18 0
+mask 23 19 0
 mask 23 35 0
 mask 23 36 0
 mask 24 0 0
 mask 24 35 0
 mask 24 36 0
 mask 25 0 0
+mask 25 15 0
+mask 25 16 0
 mask 26 0 0
+mask 26 15 0
+mask 26 16 0
 mask 26 17 0
 mask 26 18 0
 mask 26 20 0
@@ -46,7 +66,11 @@ mask 27 21 0
 mask 27 35 0
 mask 27 36 0
 mask 28 0 0
+mask 28 15 0
+mask 28 16 0
 mask 29 0 0
+mask 29 15 0
+mask 29 16 0
 mask 29 35 0
 mask 29 36 0
 mask 30 0 0
@@ -60,6 +84,8 @@ mask 33 0 0
 mask 33 35 0
 mask 33 36 0
 mask 34 0 0
+mask 34 30 0
+mask 34 31 0
 mask 35 0 0
 mask 35 23 0
 mask 35 24 0
@@ -67,6 +93,7 @@ mask 35 26 0
 mask 35 27 0
 mask 35 29 0
 mask 35 30 0
+mask 35 31 0
 mask 35 32 0
 mask 35 33 0
 mask 35 35 0
@@ -83,9 +110,13 @@ mask 36 33 0
 mask 36 35 0
 mask 36 36 0
 mask 37 0 0
+mask 37 33 0
+mask 37 34 0
 mask 38 0 0
 mask 38 23 0
 mask 38 24 0
+mask 38 33 0
+mask 38 34 0
 mask 39 0 0
 mask 39 23 0
 mask 39 24 0
@@ -132,6 +163,7 @@ colour 15 0 0 0
 onto 0 0 1
 widened 2
 kind 2105 1 1
+kind 5 1 0
 kind 3122 1 0
 kind 3132 1 0
 kind 1042 1 0
@@ -140,6 +172,7 @@ kind 943 1 0
 kind 1052 1 0
 kind 63684 1 0
 kind 12 1 0
+kind 39397 1 0
 kind 1029 1 0
 kind 3078 1 0
 kind 3131 1 0
@@ -153,7 +186,10 @@ kind 2111 1 1
 kind 41605 1 0
 kind 21 1 0
 kind 1043 1 0
+kind 1053 1 0
 kind 3087 1 0
+kind 13 1 0
 kind 3130 1 0
 kind 1050 1 0
 route 0 5 26629 26629 26629 26629 26629
+route 1 24 26254 25703 26864 26864 26864 25703 26288 25703 25703 26254 26864 26254 26254 26864 26288 25684 26864 26288 25703 26254 26830 26830 26288 26288

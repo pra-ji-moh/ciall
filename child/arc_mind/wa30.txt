@@ -1,54 +1,86 @@
 ciall-explorer-mind 1
-runs 244
+runs 245
 best 0
-mask 24 8 0
-mask 24 9 0
-mask 24 10 0
-mask 24 11 0
 mask 24 44 0
 mask 24 45 0
 mask 24 46 0
 mask 24 47 0
-mask 25 8 0
-mask 25 11 0
 mask 25 44 0
 mask 25 47 0
-mask 26 8 0
-mask 26 11 0
 mask 26 44 0
 mask 26 47 0
-mask 27 8 0
-mask 27 9 0
-mask 27 10 0
-mask 27 11 0
 mask 27 44 0
 mask 27 45 0
 mask 27 46 0
 mask 27 47 0
+mask 28 16 0
+mask 28 17 0
+mask 28 18 0
+mask 28 19 0
+mask 29 16 0
+mask 29 19 0
+mask 30 16 0
+mask 30 19 0
+mask 31 16 0
+mask 31 17 0
+mask 31 18 0
+mask 31 19 0
+mask 32 32 0
+mask 32 33 0
+mask 32 34 0
+mask 32 35 0
+mask 33 32 0
+mask 33 35 0
+mask 34 32 0
+mask 34 35 0
+mask 35 32 0
+mask 35 33 0
+mask 35 34 0
+mask 35 35 0
 mask 36 32 0
 mask 36 33 0
 mask 36 34 0
 mask 36 35 0
+mask 36 40 0
+mask 36 41 0
+mask 36 42 0
+mask 36 43 0
+mask 36 44 0
+mask 36 45 0
+mask 36 46 0
+mask 36 47 0
 mask 37 32 0
 mask 37 35 0
+mask 37 40 0
+mask 37 41 0
+mask 37 42 0
+mask 37 43 0
+mask 37 44 0
+mask 37 47 0
 mask 38 32 0
 mask 38 35 0
+mask 38 40 0
+mask 38 41 0
+mask 38 42 0
+mask 38 43 0
+mask 38 44 0
+mask 38 47 0
 mask 39 32 0
 mask 39 33 0
 mask 39 34 0
 mask 39 35 0
-mask 40 36 0
-mask 40 37 0
-mask 40 38 0
-mask 40 39 0
-mask 41 36 0
-mask 41 39 0
-mask 42 36 0
-mask 42 39 0
-mask 43 36 0
-mask 43 37 0
-mask 43 38 0
-mask 43 39 0
+mask 39 40 0
+mask 39 41 0
+mask 39 42 0
+mask 39 43 0
+mask 39 44 0
+mask 39 45 0
+mask 39 46 0
+mask 39 47 0
+mask 41 41 0
+mask 41 42 0
+mask 42 41 0
+mask 42 42 0
 mask 63 0 0
 mask 63 1 0
 mask 63 2 0
@@ -113,17 +145,17 @@ mask 63 60 0
 mask 63 61 0
 mask 63 62 0
 mask 63 63 0
-colour 0 136195 10055 0
+colour 0 138937 10246 0
 shift 1 0 -22 -6 1
-shift 2 0 16 0 1
-shift 3 0 0 -16 1
-shift 4 0 6 22 1
-colour 1 135238 83301 0
-shift 1 1 64 0 35
-shift 2 1 -64 0 12
-shift 3 1 0 64 8
-shift 4 1 0 -64 9
-colour 2 7 995 0
+shift 2 0 22 -6 1
+shift 3 0 0 -28 1
+shift 4 0 -6 6 1
+colour 1 137912 84736 0
+shift 1 1 64 0 234
+shift 2 1 -64 0 109
+shift 3 1 0 64 43
+shift 4 1 0 -64 49
+colour 2 7 1016 0
 shift 3 2 0 42 4
 shift 4 2 0 -42 3
 colour 3 10 0 0
@@ -140,22 +172,22 @@ colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
 colour 8 0 0 0
-colour 9 10388 3196 0
-shift 1 9 -16 0 2345
-shift 2 9 16 0 2909
-shift 3 9 0 -16 44
-shift 4 9 0 16 140
+colour 9 10461 3227 0
+shift 1 9 -16 0 2357
+shift 2 9 16 0 2935
+shift 3 9 0 -16 58
+shift 4 9 0 16 161
 colour 10 0 0 0
 colour 11 0 0 0
 colour 12 0 0 0
 colour 13 0 0 0
-colour 14 145389 0 0
-shift 1 14 -36 0 1
+colour 14 148291 0 0
+shift 1 14 -42 6 1
 shift 2 14 42 6 1
-shift 3 14 0 -48 1
-shift 4 14 -6 42 1
+shift 3 14 0 -36 1
+shift 4 14 6 -6 1
 colour 15 0 0 0
-onto 86498 0 3
+onto 87964 0 3
 kind 536870917 1 1
 kind 536870914 1 1
 kind 536870916 1 1
