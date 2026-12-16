@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 207
+runs 208
 best 1
 mask 0 16 0
 mask 0 17 0
@@ -33,57 +33,12 @@ mask 0 44 0
 mask 0 45 0
 mask 0 46 0
 mask 0 47 0
-mask 5 5 0
-mask 5 6 0
-mask 5 7 0
-mask 6 5 0
-mask 6 6 0
-mask 6 7 0
-mask 7 5 0
-mask 7 6 0
-mask 7 7 0
-mask 8 5 0
-mask 8 6 0
-mask 8 7 0
-mask 8 8 0
-mask 8 9 0
-mask 8 10 0
-mask 8 11 0
-mask 8 12 0
-mask 8 13 0
-mask 9 5 0
-mask 9 6 0
-mask 9 7 0
-mask 9 8 0
-mask 9 9 0
-mask 9 10 0
-mask 9 11 0
-mask 9 12 0
-mask 9 13 0
-mask 10 5 0
-mask 10 6 0
-mask 10 7 0
-mask 10 8 0
-mask 10 9 0
-mask 10 10 0
-mask 10 11 0
-mask 10 12 0
-mask 10 13 0
-mask 17 5 0
-mask 17 6 0
-mask 17 7 0
-mask 18 5 0
-mask 18 6 0
-mask 18 7 0
-mask 19 5 0
-mask 19 6 0
-mask 19 7 0
-colour 0 35120 1715 0
-shift 1 0 -405 0 1
-shift 2 0 432 0 1
-shift 3 0 0 -405 1
-shift 4 0 0 405 7
-shift 5 0 864 -432 1
+colour 0 35434 1718 0
+shift 1 0 -432 0 1
+shift 2 0 405 0 2
+shift 3 0 0 -432 1
+shift 4 0 0 432 1
+shift 5 0 -162 162 1
 colour 1 0 0 0
 colour 2 0 0 0
 colour 3 0 0 0
@@ -91,19 +46,19 @@ colour 4 0 0 0
 colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
-colour 8 37970 6 0
-shift 1 8 -54 0 78
-shift 2 8 54 0 87
-shift 3 8 0 -54 26
-shift 4 8 0 54 19
-shift 5 8 0 -162 1
+colour 8 38270 6 0
+shift 1 8 -54 0 116
+shift 2 8 54 0 137
+shift 3 8 0 -54 63
+shift 4 8 0 54 59
+shift 5 8 162 -162 1
 colour 9 0 22 0
-colour 10 32418 5275 1
-shift 1 10 459 0 1
-shift 2 10 -486 0 1
-shift 3 10 0 459 1
-shift 4 10 0 -459 7
-shift 5 10 -864 594 1
+colour 10 32721 5299 1
+shift 1 10 486 0 1
+shift 2 10 -459 0 2
+shift 3 10 0 486 1
+shift 4 10 0 -486 1
+shift 5 10 459 0 1
 colour 11 2 78 0
 shift 2 11 54 0 1
 shift 4 11 27 -27 1
@@ -114,14 +69,14 @@ shift 3 12 0 -54 1
 shift 4 12 -27 -27 2
 shift 5 12 81 -81 1
 colour 13 0 0 0
-colour 14 179 496 0
+colour 14 179 506 0
 shift 1 14 216 0 1
 shift 2 14 -108 0 1
 shift 3 14 0 81 1
 shift 4 14 54 -81 27
 shift 5 14 -135 -27 1
 colour 15 0 3 0
-onto 6542 1 4
+onto 6566 1 4
 widened 2
 kind 11309 1 1
 kind 5359 1 1
@@ -228,4 +183,4 @@ kind 2095 1 1
 kind 14525 1 1
 kind 2237 1 0
 kind 8225 1 1
-route 0 8 27303 8192 12288 20480 20480 20480 12288 16384
+route 0 6 27115 20480 25680 8192 26511 26511
