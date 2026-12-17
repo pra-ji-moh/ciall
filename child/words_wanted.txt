@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-17 16:39
+# the edge of the child's language, 2026-12-17 21:12
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           220 | near | 1019
-#   number          308 | size, many | 0
+#   space           219 | near | 1088
+#   number          311 | size, many | 0
 #   body            0 | - | 0
-#   time            142 | - | 0
-#   pattern         157 | line | 0
-#   others          33 | follow, appears | 170
-#   transformation  0 | becomes-size, merge-split | 815
+#   time            144 | - | 0
+#   pattern         160 | line | 0
+#   others          33 | follow, appears | 173
+#   transformation  0 | becomes-size, merge-split | 908
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 1 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
-follow	suggested 30 times (library); I have no word to test it with
-line	accounts for 157 cases in study, but cannot be held in play yet
+follow	suggested 31 times (library); I have no word to test it with
+line	accounts for 160 cases in study, but cannot be held in play yet
 many	accounts for 230 cases in study, but cannot be held in play yet
-merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 178 cases in study, but cannot be held in play yet
-size	accounts for 78 cases in study, but cannot be held in play yet
+merge-split	suggested 3 times (library); I have no word to test it with
+near	accounts for 177 cases in study, but cannot be held in play yet
+size	accounts for 81 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	910 cases
-unreached:size	785 cases
-unreached:gone	170 cases
-unreached:moved	109 cases
+unreached:stayed	974 cases
+unreached:size	878 cases
+unreached:gone	173 cases
+unreached:moved	114 cases
 unreached:other	15 cases
 unreached:colour	15 cases
