@@ -1236,3 +1236,8 @@
   from version 121 (one of 12 still standing) it made version 194: SELF_RESTLESS_WINDOW 24u->12u; SELF_SHIFT_SURE 2u->1u
   development games, two seeds averaged: 2.0 levels, 0.064% (its parent: 3.5, 0.865%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-17 02:08  (building itself: one generation)
+  from version 71 (one of 12 still standing) it made version 195: combined 71 and 81
+  development games, two seeds averaged: 5.5 levels, 1.005% (its parent: 14.5, 0.715%)
+  kept in the archive (still standing); the child in use stays as it is
