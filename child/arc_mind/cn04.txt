@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 209
+runs 210
 best 1
 mask 0 16 0
 mask 0 17 0
@@ -33,12 +33,12 @@ mask 0 44 0
 mask 0 45 0
 mask 0 46 0
 mask 0 47 0
-colour 0 36094 1730 0
-shift 1 0 -405 0 1
+colour 0 36146 1731 0
+shift 1 0 -405 0 4
 shift 2 0 405 0 1
-shift 3 0 0 -405 3
+shift 3 0 0 -432 2
 shift 4 0 0 432 1
-shift 5 0 864 -432 1
+shift 5 0 -864 864 1
 colour 1 0 0 0
 colour 2 0 0 0
 colour 3 0 0 0
@@ -46,19 +46,19 @@ colour 4 0 0 0
 colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
-colour 8 38842 6 0
-shift 1 8 -54 0 180
-shift 2 8 54 0 212
-shift 3 8 0 -54 125
-shift 4 8 0 54 131
-shift 5 8 0 -162 1
+colour 8 38893 6 0
+shift 1 8 -54 0 192
+shift 2 8 54 0 221
+shift 3 8 0 -54 134
+shift 4 8 0 54 136
+shift 5 8 162 0 1
 colour 9 0 22 0
-colour 10 33296 5350 1
-shift 1 10 459 0 1
+colour 10 33348 5353 1
+shift 1 10 459 0 4
 shift 2 10 -459 0 1
-shift 3 10 0 459 3
+shift 3 10 0 486 2
 shift 4 10 0 -486 1
-shift 5 10 -864 594 1
+shift 5 10 864 -864 1
 colour 11 2 78 0
 shift 2 11 54 0 1
 shift 4 11 27 -27 1
@@ -69,15 +69,18 @@ shift 3 12 0 -54 1
 shift 4 12 -27 -27 2
 shift 5 12 81 -81 1
 colour 13 0 0 0
-colour 14 179 523 0
+colour 14 179 525 0
 shift 1 14 216 0 1
 shift 2 14 -108 0 1
 shift 3 14 0 81 1
 shift 4 14 54 -81 27
 shift 5 14 -135 -27 1
 colour 15 0 3 0
-onto 6618 1 1
+onto 6621 1 4
 widened 2
+deep-here 2 14 11 1 16 12
+deep-here 7 7 11 1 16 12
+deep-here 11 1 12 0 16 12
 kind 11309 1 1
 kind 5359 1 1
 kind 536870917 1 1
