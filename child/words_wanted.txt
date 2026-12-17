@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-17 01:34
+# the edge of the child's language, 2026-12-17 09:11
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           46 | near | 182
-#   number          75 | size, many | 0
+#   space           213 | near | 1105
+#   number          300 | size, many | 0
 #   body            0 | - | 0
-#   time            33 | - | 0
-#   pattern         45 | line | 0
-#   others          3 | follow, appears | 15
-#   transformation  0 | becomes-size, merge-split | 129
+#   time            150 | - | 0
+#   pattern         148 | line | 0
+#   others          35 | follow, appears | 174
+#   transformation  0 | becomes-size, merge-split | 871
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 1 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
 follow	suggested 30 times (library); I have no word to test it with
-line	accounts for 45 cases in study, but cannot be held in play yet
-many	accounts for 51 cases in study, but cannot be held in play yet
+line	accounts for 148 cases in study, but cannot be held in play yet
+many	accounts for 221 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 41 cases in study, but cannot be held in play yet
-size	accounts for 24 cases in study, but cannot be held in play yet
+near	accounts for 169 cases in study, but cannot be held in play yet
+size	accounts for 79 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	147 cases
-unreached:size	122 cases
-unreached:moved	35 cases
-unreached:gone	15 cases
-unreached:other	5 cases
-unreached:colour	2 cases
+unreached:stayed	970 cases
+unreached:size	838 cases
+unreached:gone	174 cases
+unreached:moved	135 cases
+unreached:other	17 cases
+unreached:colour	16 cases
