@@ -1256,3 +1256,6 @@
   from version 73 (one of 11 still standing) it made version 198: SELF_RESTLESS_WINDOW 24u->16u; SELF_SHIFT_SURE 2u->1u; SELF_FRESH_STARTS 1u->3u
   development games, two seeds averaged: 13.0 levels, 0.652% (its parent: 13.5, 0.717%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-18 14:15  (building itself: one generation)
+  from version 76 it made a version it had already made (combined 76 and 71); it tries again next time
