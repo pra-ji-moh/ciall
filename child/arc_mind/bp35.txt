@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 243
+runs 244
 best 2
 mask 0 0 0
 mask 0 1 0
@@ -1978,50 +1978,50 @@ mask 63 60 0
 mask 63 61 0
 mask 63 62 0
 mask 63 63 0
-colour 0 230 0 0
+colour 0 236 0 0
 shift 3 0 18 0 43
-shift 4 0 18 0 33
+shift 4 0 18 0 39
 shift 7 0 -18 0 36
 colour 1 0 0 0
 colour 2 0 0 0
-colour 3 75 0 0
-shift 3 3 305 25 5
+colour 3 78 0 0
+shift 3 3 305 25 6
 shift 4 3 89 25 1
 shift 7 3 -464 36 1
 colour 4 0 0 0
-colour 5 5510 47 45
-shift 3 5 0 -90 273
-shift 4 5 0 90 381
+colour 5 5550 47 46
+shift 3 5 0 -90 283
+shift 4 5 0 90 411
 shift 7 5 0 90 1
 colour 6 0 0 0
-colour 7 53 0 45
+colour 7 54 0 46
 shift 3 7 90 0 1
-shift 4 7 90 0 51
+shift 4 7 90 0 52
 shift 7 7 -90 0 1
 colour 8 0 0 0
-colour 9 7768 0 0
+colour 9 7891 0 0
 shift 3 9 0 -32 1
 shift 4 9 0 -4 1
 shift 7 9 0 -36 1
-colour 10 5511 3561 0
-shift 3 10 0 138 273
-shift 4 10 0 -138 381
+colour 10 5551 3605 0
+shift 3 10 0 138 283
+shift 4 10 0 -138 411
 shift 7 10 0 -138 1
-colour 11 7602 0 0
+colour 11 7706 0 0
 shift 3 11 0 -16 1
 shift 4 11 0 4 1
 shift 7 11 0 4 2
 colour 12 0 0 0
 colour 13 0 0 0
-colour 14 75 104 0
+colour 14 76 108 0
 shift 3 14 1008 0 2
-shift 4 14 756 0 6
+shift 4 14 756 0 7
 shift 7 14 -1512 0 1
-colour 15 213 0 0
+colour 15 219 0 0
 shift 3 15 216 0 39
-shift 4 15 216 0 55
+shift 4 15 216 0 61
 shift 7 15 -216 0 35
-onto 3696 45 5
+onto 3744 46 5
 family-here ONTO 1
 family ONTO_R 1
 kind 44006 1 0
