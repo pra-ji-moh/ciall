@@ -13934,3 +13934,88 @@ practice, with what study found against without:
   sb26   without: 0 levels, 13 unaccounted, right 241/244  |  with: 0 levels, 12 unaccounted, right 240/241
   r11l   without: 1 levels, 154 unaccounted, right 540/590  |  with: 1 levels, 149 unaccounted, right 627/670
 
+== study, 2026-12-18 01:01: 947 cases it could not account for in play, from 9 games
+
+families of fact, and how many cases each accounts for:
+  touch    14   (usable in play)
+  nth      50   (usable in play)
+  level     0   (usable in play)
+  ahead    17   (usable in play)
+  cycle    14   (usable in play)
+  near     73   (study only: a word it wants)
+  line     67   (study only: a word it wants)
+  size     39   (study only: a word it wants)
+  many     85   (study only: a word it wants)
+accounted for: 142 of 947; still with no account: 805
+
+how hard each game is (bits of evidence it could not account for) and practice given:
+  cd82    664.6 bits, 200 cases, 3 newly playable, 2 practice runs
+  tr87    598.4 bits, 185 cases, 15 newly playable, 2 practice runs
+  re86    461.7 bits, 123 cases, 7 newly playable, 1 practice runs
+  g50t    358.7 bits, 114 cases, 4 newly playable, 1 practice runs
+  wa30    344.5 bits, 100 cases, 10 newly playable, 1 practice runs
+  lf52    337.0 bits, 91 cases, 9 newly playable, 1 practice runs
+  lp85    200.8 bits, 63 cases, 0 newly playable, 0 practice runs
+  ar25    157.7 bits, 38 cases, 3 newly playable, 1 practice runs
+
+reading: 12 questions
+  could not read arXiv about 'Lights Out (game)': HTTP Error 429: Unknown Error
+  could not read arXiv about 'Pac-Man': export.arxiv.org refused earlier this run
+  could not read arXiv about 'Snake (video game genre)': export.arxiv.org refused earlier this run
+  could not read arXiv about 'Sokoban': export.arxiv.org refused earlier this run
+  could not read arXiv about 'abstraction and reasoning corpus': export.arxiv.org refused earlier this run
+  could not read arXiv about 'puzzle video game block pushing': export.arxiv.org refused earlier this run
+  could not read arXiv about 'puzzle video game collectible item': export.arxiv.org refused earlier this run
+  could not read arXiv about 'puzzle video game mechanics': export.arxiv.org refused earlier this run
+  could not read arXiv about 'puzzle video game object grows': export.arxiv.org refused earlier this run
+  could not read arXiv about 'puzzle video game obstacle': export.arxiv.org refused earlier this run
+  could not read arXiv about 'puzzle video game tile colour change': export.arxiv.org refused earlier this run
+  could not read arXiv about 'tile-based video game collision': export.arxiv.org refused earlier this run
+  36 new sources
+
+what it read and was told, and whether its own sightings bore it out:
+  WANT:follow            cannot test: I do not have a word for it     (15 suggestions, e.g. List of Pac-Man video games)
+  cycle                  borne out: accounts for 14 cases             (14 suggestions, e.g. Lights Out (game))
+  ahead                  borne out: accounts for 17 cases             (9 suggestions, e.g. Snake (video game genre))
+  touch                  borne out: accounts for 14 cases             (8 suggestions, e.g. Ms. Pac-Man)
+  WANT:becomes-size      cannot test: I do not have a word for it     (4 suggestions, e.g. Snake (video game genre))
+  WANT:merge-split       cannot test: I do not have a word for it     (3 suggestions, e.g. It Takes Two (video game))
+  near                   borne out: accounts for 73 cases             (2 suggestions, e.g. Lights Out (game))
+  line                   borne out: accounts for 67 cases             (2 suggestions, e.g. Snake (video game genre))
+  WANT:appears           cannot test: I do not have a word for it     (1 suggestions, e.g. Ms. Pac-Man)
+
+holding in play from now: touch, nth, level, misread, ahead, cycle
+
+by kind of sense: cases its words account for / words it wants / cases nothing reaches:
+  space             90 / near                                   / 415
+  number           124 / size, many                             /   0
+  body               0 / -                                      /   0
+  time              64 / -                                      /   0
+  pattern           67 / line                                   /   0
+  others            14 / appears, follow                        /  63
+  transformation     0 / becomes-size, merge-split              / 327   <- a sense it lacks
+
+why, case by case (the first few):
+  colour 10, act 1, in ar25: it changed size. In play I had no rule that says so. Studying the 22 times, it turns on whether it was at least 108 cells big: if so, it would do any of 145 things; if not, it would do any of 2 things. I hold this because every one of the 22 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 4, act 4, in ar25: it moved 0 down and -3 across. In play I had no rule that says so. Studying the 19 times, it turns on whether colour 5 was within 3 cells of it: if so, it would go; if not, it would do any of 2 things. I hold this because every one of the 19 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 5, act 3, in ar25: it changed colour. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 143 times: something unseen changed then: if so, it would change colour; if not, it would move 0 down and -3 across unless something is in the way. I hold this because every one of the 48 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 10, act 2, in ar25: it changed size. In play I had no rule that says so. Studying the 5 times, it turns on whether colour 4 was within 4 cells of it: if so, it would do any of 3 things; if not, it would do any of 2 things. I hold this because every one of the 5 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 5, act 1, in ar25: it changed size. In play I had no rule that says so. Studying the 48 times, it turns on whether it was touching colour 0: if so, it would change size; if not, it would do any of 272 things. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Ms. Pac-Man). The first time that fact holds and it does something else, I drop it.
+  colour 0, act 2, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 719 times: something unseen changed then: if so, it would do any of 3 things; if not, it would do any of 2 things. I hold this because every one of the 48 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 4, act 5, in cd82: it changed size. In play I had no rule that says so. Studying the 8 times, it turns on whether it was at least 60 cells big: if so, it would do any of 289 things; if not, it would do any of 2 things. I hold this because every one of the 8 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 0, act 20, in cd82: it turned colour 3. In play I had no rule that says so. Studying the 6 times, it turns on whether colour 12 was within 2 cells of it: if so, it would do any of 202 things; if not, it would do any of 2 things. I hold this because every one of the 6 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 0, act 8, in cd82: it stayed where it was. In play I had no rule that says so. Studying the 8 times, it turns on whether there were at least 2 cells of colour 12 around it: if so, it would do any of 2 things; if not, it would do any of 202 things. I hold this because every one of the 8 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 2, act 3, in cd82: it changed size. In play I had no rule that says so. Studying the 8 times, it turns on whether colour 5 was within 2 cells of it: if so, it would do any of 289 things; if not, it would change size. I hold this because every one of the 8 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 15, act 3, in cd82: it changed size. In play I had no rule that says so. Studying the 14 times, it turns on whether there were at least 2 cells of colour 0 around it: if so, it would do any of 278 things; if not, it would change size. I hold this because every one of the 14 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 4, act 8, in cd82: it stayed where it was. In play I had no rule that says so. Studying the 41 times, it turns on whether it was at least 22 cells big: if so, it would do any of 2 things; if not, it would do any of 205 things. I hold this because every one of the 41 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 0, act 4, in ar25: it moved -3 down and -3 across, and no fact in any family I have splits the 14 times. I need a word I do not have.
+  colour 0, act 7, in ar25: it stayed where it was, and no fact in any family I have splits the 18 times. I need a word I do not have.
+  colour 10, act 2, in ar25: it changed size, and no fact in any family I have splits the 25 times. I need a word I do not have.
+  colour 10, act 7, in ar25: it changed size, and no fact in any family I have splits the 15 times. I need a word I do not have.
+  colour 0, act 3, in ar25: it stayed where it was, and no fact in any family I have splits the 48 times. I need a word I do not have.
+
+
+practice, with what study found against without:
+  cd82   without: 1 levels, 104 unaccounted, right 102/125  |  with: 1 levels, 90 unaccounted, right 122/137
+  tr87   without: 0 levels, 63 unaccounted, right 292/294  |  with: 0 levels, 43 unaccounted, right 281/283
+
