@@ -14324,3 +14324,77 @@ practice, with what study found against without:
   re86   without: 0 levels, 58 unaccounted, right 863/872  |  with: 0 levels, 43 unaccounted, right 971/978
   tr87   without: 0 levels, 63 unaccounted, right 292/294  |  with: 0 levels, 43 unaccounted, right 281/283
 
+== study, 2026-12-19 02:53: 2506 cases it could not account for in play, from 23 games
+
+families of fact, and how many cases each accounts for:
+  touch    32   (usable in play)
+  nth     112   (usable in play)
+  level     0   (usable in play)
+  ahead    40   (usable in play)
+  cycle    30   (usable in play)
+  near    178   (study only: a word it wants)
+  line    156   (study only: a word it wants)
+  size     78   (study only: a word it wants)
+  many    228   (study only: a word it wants)
+accounted for: 354 of 2506; still with no account: 2152
+
+how hard each game is (bits of evidence it could not account for) and practice given:
+  sb26    771.7 bits, 200 cases, 11 newly playable, 1 practice runs
+  r11l    696.6 bits, 200 cases, 7 newly playable, 1 practice runs
+  ka59    668.8 bits, 200 cases, 3 newly playable, 1 practice runs
+  cd82    657.1 bits, 200 cases, 5 newly playable, 1 practice runs
+  wa30    639.3 bits, 200 cases, 3 newly playable, 1 practice runs
+  sc25    575.4 bits, 178 cases, 4 newly playable, 1 practice runs
+  ls20    519.3 bits, 107 cases, 33 newly playable, 1 practice runs
+  sp80    488.7 bits, 154 cases, 3 newly playable, 1 practice runs
+
+reading: 12 questions
+  60 new sources
+
+what it read and was told, and whether its own sightings bore it out:
+  WANT:follow            cannot test: I do not have a word for it     (30 suggestions, e.g. Playing a 2D Game Indefinitely using NEA)
+  ahead                  borne out: accounts for 40 cases             (28 suggestions, e.g. Playing a 2D Game Indefinitely using NEA)
+  cycle                  borne out: accounts for 30 cases             (13 suggestions, e.g. Lights Out (game))
+  touch                  borne out: accounts for 32 cases             (9 suggestions, e.g. Ms. Pac-Man)
+  WANT:becomes-size      cannot test: I do not have a word for it     (6 suggestions, e.g. Random Walk Learning and the Pac-Man Att)
+  line                   borne out: accounts for 156 cases            (4 suggestions, e.g. Monge-Ampère of Pac-Man)
+  near                   borne out: accounts for 178 cases            (2 suggestions, e.g. Lights Out (game))
+  WANT:appears           cannot test: I do not have a word for it     (2 suggestions, e.g. Ms. Pac-Man)
+  WANT:merge-split       cannot test: I do not have a word for it     (2 suggestions, e.g. It Takes Two (video game))
+  nth                    borne out: accounts for 112 cases            (1 suggestions, e.g. Random Walk Learning and the Pac-Man Att)
+
+holding in play from now: touch, nth, level, misread, ahead, cycle
+
+by kind of sense: cases its words account for / words it wants / cases nothing reaches:
+  space            218 / near                                   / 1082
+  number           306 / size, many                             /   0
+  body               0 / -                                      /   0
+  time             142 / -                                      /   0
+  pattern          156 / line                                   /   0
+  others            32 / follow, appears                        / 174
+  transformation     0 / becomes-size, merge-split              / 896   <- a sense it lacks
+
+why, case by case (the first few):
+  colour 10, act 1, in ar25: it changed size. In play I had no rule that says so. Studying the 24 times, it turns on whether it was at least 108 cells big: if so, it would do any of 145 things; if not, it would do any of 2 things. I hold this because every one of the 24 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 4, act 4, in ar25: it moved 0 down and -3 across. In play I had no rule that says so. Studying the 41 times, it turns on whether colour 5 was within 3 cells of it: if so, it would go; if not, it would do any of 2 things. I hold this because every one of the 41 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 0, act 2, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 712 times: something unseen changed then: if so, it would do any of 3 things; if not, it would do any of 2 things. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 2, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 12 times, it turns on whether there were at least 2 cells of colour 0 around it: if so, it would do any of 3 things; if not, it would do any of 2 things. I hold this because every one of the 12 sightings agrees with it. The first time that fact holds and it does something else, I drop it.
+  colour 4, act 2, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 204 times: something unseen changed then: if so, it would do any of 18 things; if not, it would do any of 4 things. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 5, act 7, in ar25: it stayed where it was. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 192 times: something unseen changed then: if so, it would stay where it is; if not, it would change size. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 3, act 22, in bp35: it moved -8 down and -8 across. In play I had no rule that says so. Studying the 48 times, it turns on whether it was touching colour 14: if so, it would do any of 7 things; if not, it would do any of 41 things. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Ms. Pac-Man). The first time that fact holds and it does something else, I drop it.
+  colour 3, act 4, in bp35: it moved -6 down and -6 across. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 520 times: something unseen changed then: if so, it would do any of 2 things; if not, it would move 6 down and 0 across unless something is in the way. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 10, act 22, in bp35: it changed size. In play I had no rule that says so. Studying the 7 times, it turns on whether colour 3 was within 3 cells of it: if so, it would change size; if not, it would do any of 256 things. I hold this because every one of the 7 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 14, act 6, in bp35: it moved -6 down and -6 across. In play I had no rule that says so. Studying the 30 times, it turns on whether colour 9 was within 4 cells of it: if so, it would do any of 34 things; if not, it would do any of 2 things. I hold this because every one of the 30 sightings agrees with it, and the idea was suggested by library (Lights Out (game)). The first time that fact holds and it does something else, I drop it.
+  colour 5, act 11, in bp35: it changed size. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 117 times: something unseen changed then: if so, it would do any of 2 things; if not, it would do any of 272 things. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 14, act 11, in bp35: it moved 0 down and 6 across. In play I had no rule that says so. Studying the 48 times, it turns on whether this had already happened 1007 times: something unseen changed then: if so, it would do any of 2 things; if not, it would stay where it is. I hold this because every one of the 48 sightings agrees with it, and the idea was suggested by library (Random Walk Learning and the Pac-Man Attack). The first time that fact holds and it does something else, I drop it.
+  colour 0, act 4, in ar25: it moved -3 down and -3 across, and no fact in any family I have splits the 14 times. I need a word I do not have.
+  colour 0, act 7, in ar25: it stayed where it was, and no fact in any family I have splits the 18 times. I need a word I do not have.
+  colour 10, act 2, in ar25: it changed size, and no fact in any family I have splits the 30 times. I need a word I do not have.
+  colour 10, act 7, in ar25: it changed size, and no fact in any family I have splits the 19 times. I need a word I do not have.
+  colour 0, act 3, in ar25: it stayed where it was, and no fact in any family I have splits the 48 times. I need a word I do not have.
+
+
+practice, with what study found against without:
+  sb26   without: 0 levels, 13 unaccounted, right 241/244  |  with: 0 levels, 12 unaccounted, right 240/241
+  r11l   without: 1 levels, 154 unaccounted, right 540/590  |  with: 1 levels, 149 unaccounted, right 627/670
+
