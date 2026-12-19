@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-19 09:09
+# the edge of the child's language, 2026-12-19 15:01
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           233 | near | 1110
-#   number          330 | size, many | 0
+#   space           234 | near | 1013
+#   number          313 | size, many | 0
 #   body            0 | - | 0
-#   time            163 | - | 0
-#   pattern         167 | line | 0
-#   others          41 | follow, appears | 175
-#   transformation  0 | becomes-size, merge-split | 933
+#   time            156 | - | 0
+#   pattern         164 | line | 0
+#   others          36 | follow, appears | 165
+#   transformation  0 | becomes-size, merge-split | 824
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
-appears	suggested 1 times (library); I have no word to test it with
+appears	suggested 2 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
 follow	suggested 29 times (library); I have no word to test it with
-line	accounts for 167 cases in study, but cannot be held in play yet
-many	accounts for 243 cases in study, but cannot be held in play yet
+line	accounts for 164 cases in study, but cannot be held in play yet
+many	accounts for 235 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 183 cases in study, but cannot be held in play yet
-size	accounts for 87 cases in study, but cannot be held in play yet
+near	accounts for 184 cases in study, but cannot be held in play yet
+size	accounts for 78 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	992 cases
-unreached:size	901 cases
-unreached:gone	175 cases
-unreached:moved	118 cases
-unreached:colour	17 cases
-unreached:other	15 cases
+unreached:stayed	907 cases
+unreached:size	791 cases
+unreached:gone	165 cases
+unreached:moved	106 cases
+unreached:other	18 cases
+unreached:colour	15 cases
