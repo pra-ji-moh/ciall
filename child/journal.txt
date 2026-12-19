@@ -95018,3 +95018,154 @@
 2026-12-19 14:19  the stretch ends: 15180 worlds in all
 2026-12-19 14:19  ARC-AGI-3, all 25 public games, remembering what it settled before:
     this stretch it ended 20 of 165 levels; the most it has ever ended is 34
+
+2026-12-19 19:09  a stretch of growth begins. Where it stands: mazes frontier 9; keys and doors frontier 9; pushing frontier 9;
+  world 15181  mazes  difficulty 9  seed 15181
+    finished all 3 levels in 85 actions, shortest 72; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 5; it ends a level by covering: colour 15
+    nothing it could not explain
+  handled the hardest mazes it can be given, three times running
+  world 15182  keys and doors  difficulty 9  seed 15182
+    finished all 3 levels in 275 actions, shortest 258; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 3 colour 12; it ends a level by covering: colour 8
+    causes it found: covering colour 15 turns colour 12 into colour 1;
+    nothing it could not explain
+  world 15183  pushing  difficulty 9  seed 15183
+    finished all 3 levels in 299 actions, shortest 59; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 2; it ends a level by covering: nothing settled
+    it pushes a thing of 4 cells, 25 times; a level ends when that thing covers colour 10
+    it stranded itself and started a level again 1 time
+    what it could not explain: 6 times it had nowhere left to go, so something it had concluded was wrong;
+  world 15184  mazes  difficulty 9  seed 15184
+    finished all 3 levels in 108 actions, shortest 90; after the first level 1.00 times the shortest
+    itself: 9 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 6; it ends a level by covering: colour 2
+    nothing it could not explain
+  world 15185  keys and doors  difficulty 9  seed 15185
+    finished all 3 levels in 339 actions, shortest 261; after the first level 1.21 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 10 colour 11; it ends a level by covering: colour 3
+    causes it found: covering colour 12 turns colour 11 into colour 5;
+    nothing it could not explain
+  world 15186  pushing  difficulty 9  seed 15186
+    finished all 3 levels in 65 actions, shortest 56; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 9; it ends a level by covering: nothing settled
+    it pushes a thing of 4 cells, 26 times; a level ends when that thing covers colour 11
+    nothing it could not explain
+  world 15187  mazes  difficulty 9  seed 15187
+    finished all 3 levels in 96 actions, shortest 84; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 10; it ends a level by covering: colour 11
+    nothing it could not explain
+  world 15188  keys and doors  difficulty 9  seed 15188
+    finished all 3 levels in 311 actions, shortest 256; after the first level 1.25 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 4 colour 6; it ends a level by covering: colour 10
+    causes it found: covering colour 8 turns colour 4 into colour 5;
+    nothing it could not explain
+  handled the hardest keys and doors it can be given, three times running
+  world 15189  pushing  difficulty 9  seed 15189
+    finished all 3 levels in 84 actions, shortest 70; after the first level 1.00 times the shortest
+    itself: 9 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 12; it ends a level by covering: nothing settled
+    it pushes a thing of 9 cells, 31 times; a level ends when that thing covers colour 8
+    nothing it could not explain
+  handled the hardest pushing it can be given, three times running
+  world 15190  mazes  difficulty 9  seed 15190
+    finished all 3 levels in 85 actions, shortest 77; after the first level 1.00 times the shortest
+    itself: 9 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 2; it ends a level by covering: colour 11
+    nothing it could not explain
+  handled the hardest mazes it can be given, three times running
+  world 15191  keys and doors  difficulty 9  seed 15191
+    finished all 3 levels in 295 actions, shortest 240; after the first level 1.00 times the shortest
+    itself: 1 cell that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 3 colour 14; it ends a level by covering: colour 15
+    causes it found: covering colour 6 turns colour 3 into colour 13;
+    what it could not explain: 17 times it had nowhere left to go, so something it had concluded was wrong;
+  world 15192  pushing  difficulty 9  seed 15192
+    finished all 3 levels in 76 actions, shortest 46; after the first level 1.00 times the shortest
+    itself: 1 cell that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 9; it ends a level by covering: nothing settled
+    it pushes a thing of 1 cell, 27 times; a level ends when that thing covers colour 10
+    nothing it could not explain
+  world 15193  mazes  difficulty 9  seed 15193
+    finished all 3 levels in 93 actions, shortest 84; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 13; it ends a level by covering: colour 4
+    nothing it could not explain
+  world 15194  keys and doors  difficulty 9  seed 15194
+    finished all 3 levels in 299 actions, shortest 239; after the first level 1.20 times the shortest
+    itself: 9 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 1 colour 4; it ends a level by covering: colour 12
+    causes it found: covering colour 8 turns colour 4 into colour 11;
+    what it could not explain: 3 times it had nowhere left to go, so something it had concluded was wrong;
+  world 15195  pushing  difficulty 9  seed 15195
+    finished all 3 levels in 73 actions, shortest 63; after the first level 1.00 times the shortest
+    itself: 1 cell that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 14; it ends a level by covering: nothing settled
+    it pushes a thing of 1 cell, 23 times; a level ends when that thing covers colour 10
+    nothing it could not explain
+  world 15196  mazes  difficulty 9  seed 15196
+    finished all 3 levels in 80 actions, shortest 70; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 12; it ends a level by covering: colour 14
+    nothing it could not explain
+  world 15197  keys and doors  difficulty 9  seed 15197
+    finished all 3 levels in 327 actions, shortest 286; after the first level 1.14 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 0 colour 13; it ends a level by covering: colour 15
+    causes it found: covering colour 14 turns colour 0 into colour 12;
+    nothing it could not explain
+  handled the hardest keys and doors it can be given, three times running
+  world 15198  pushing  difficulty 9  seed 15198
+    finished all 3 levels in 105 actions, shortest 88; after the first level 1.00 times the shortest
+    itself: 1 cell that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 14; it ends a level by covering: nothing settled
+    it pushes a thing of 1 cell, 39 times; a level ends when that thing covers colour 7
+    nothing it could not explain
+  handled the hardest pushing it can be given, three times running
+  world 15199  mazes  difficulty 9  seed 15199
+    finished all 3 levels in 106 actions, shortest 94; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 11; it ends a level by covering: colour 13
+    nothing it could not explain
+  handled the hardest mazes it can be given, three times running
+  world 15200  keys and doors  difficulty 9  seed 15200
+    finished all 3 levels in 301 actions, shortest 232; after the first level 1.31 times the shortest
+    itself: 1 cell that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 1 colour 11; it ends a level by covering: colour 12
+    causes it found: covering colour 4 turns colour 1 into colour 14;
+    nothing it could not explain
+  world 15201  pushing  difficulty 9  seed 15201
+    finished all 3 levels in 306 actions, shortest 75; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 13; it ends a level by covering: nothing settled
+    it pushes a thing of 4 cells, 31 times; a level ends when that thing covers colour 3
+    it stranded itself and started a level again 1 time
+    what it could not explain: 6 times it had nowhere left to go, so something it had concluded was wrong;
+  world 15202  mazes  difficulty 9  seed 15202
+    finished all 3 levels in 90 actions, shortest 80; after the first level 1.00 times the shortest
+    itself: 4 cells that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 5; it ends a level by covering: colour 8
+    nothing it could not explain
+  world 15203  keys and doors  difficulty 9  seed 15203
+    finished all 3 levels in 361 actions, shortest 302; after the first level 1.23 times the shortest
+    itself: 1 cell that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 5 colour 12; it ends a level by covering: colour 14
+    causes it found: covering colour 2 turns colour 12 into colour 4;
+    nothing it could not explain
+  world 15204  pushing  difficulty 9  seed 15204
+    finished all 3 levels in 299 actions, shortest 76; after the first level 1.00 times the shortest
+    itself: 1 cell that moved together; 4 actions that move it, 1 that do nothing
+    in the way: colour 0; it ends a level by covering: nothing settled
+    it pushes a thing of 1 cell, 32 times; a level ends when that thing covers colour 12
+    it stranded itself and started a level again 1 time
+    what it could not explain: 6 times it had nowhere left to go, so something it had concluded was wrong;
+2026-12-19 19:10  the stretch ends: 15204 worlds in all
+2026-12-19 19:10  ARC-AGI-3, all 25 public games, remembering what it settled before:
+    this stretch it ended 20 of 165 levels; the most it has ever ended is 34
