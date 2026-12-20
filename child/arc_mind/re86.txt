@@ -1,7 +1,7 @@
 ciall-explorer-mind 1
-runs 394
+runs 395
 best 1
-mask 21 33 1
+mask 15 27 1
 mask 23 39 0
 mask 23 40 0
 mask 23 41 0
@@ -10,7 +10,6 @@ mask 24 41 0
 mask 25 39 0
 mask 25 40 0
 mask 25 41 0
-mask 27 39 1
 mask 63 0 0
 mask 63 1 0
 mask 63 2 0
@@ -75,54 +74,54 @@ mask 63 60 0
 mask 63 61 0
 mask 63 62 0
 mask 63 63 0
-colour 0 369612 0 0
-shift 1 0 -3 0 78269
-shift 2 0 3 0 72297
-shift 3 0 0 -3 72618
-shift 4 0 0 3 70794
-shift 5 0 6 21 1
+colour 0 373271 0 0
+shift 1 0 -3 0 79048
+shift 2 0 3 0 72968
+shift 3 0 0 -3 73384
+shift 4 0 0 3 71489
+shift 5 0 -39 -15 1
 colour 1 0 0 0
 colour 2 0 0 0
 colour 3 0 0 0
-colour 4 2321 4 0
-shift 1 4 6 30 1
-shift 2 4 -25 0 2
-shift 3 4 -12 6 1
-shift 4 4 -12 -16 1
-colour 5 280478 71644 0
-shift 1 5 144 -3 1
-shift 2 5 -123 0 1
-shift 3 5 0 135 1
-shift 4 5 12 -143 1
-shift 5 5 -6 -21 1
+colour 4 2355 4 0
+shift 1 4 25 0 2
+shift 2 4 -25 0 3
+shift 3 4 12 16 2
+shift 4 4 -12 -16 2
+colour 5 281326 73879 0
+shift 1 5 91 -4 1
+shift 2 5 -91 4 2
+shift 3 5 -8 95 1
+shift 4 5 0 -69 1
+shift 5 5 -33 -9 1
 colour 6 0 0 0
 colour 7 0 0 0
 colour 8 0 0 0
-colour 9 143158 35383 55
-shift 1 9 -156 0 1
-shift 2 9 156 0 4
+colour 9 143622 36306 56
+shift 1 9 -153 0 1
+shift 2 9 144 0 3
 shift 3 9 0 -156 9
-shift 4 9 0 156 3
-shift 5 9 -12 24 1
+shift 4 9 0 156 9
+shift 5 9 9 -9 1
 colour 10 0 0 0
-colour 11 112016 5639 0
-shift 1 11 -132 0 1457
-shift 2 11 132 0 547
+colour 11 112027 5664 0
+shift 1 11 -132 0 1465
+shift 2 11 132 0 550
 shift 3 11 0 -132 2
 shift 4 11 0 132 1
-colour 12 36664 1757 0
-shift 1 12 -132 0 2
-shift 2 12 132 0 1
-shift 3 12 0 -132 4
-shift 4 12 0 132 3
-colour 13 43910 1299 0
-shift 1 13 -102 -15 1
-shift 2 13 -6 0 1
-shift 3 13 -15 -102 1
-shift 4 13 15 102 1
+colour 12 37029 1814 0
+shift 1 12 -45 27 1
+shift 2 12 132 0 4
+shift 3 12 0 -102 1
+shift 4 12 0 66 2
+colour 13 44371 1341 0
+shift 1 13 -88 4 1
+shift 2 13 88 -4 2
+shift 3 13 8 -92 1
+shift 4 13 0 105 1
 colour 14 0 0 0
 colour 15 0 2 0
-onto 115728 55 3
+onto 119010 56 12
 widened 2
 kind 536870917 1 1
 kind 536870914 1 1
