@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-19 22:51
+# the edge of the child's language, 2026-12-20 01:46
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           226 | near | 1103
-#   number          315 | size, many | 0
+#   space           228 | near | 1055
+#   number          311 | size, many | 0
 #   body            0 | - | 0
-#   time            155 | - | 0
-#   pattern         161 | line | 0
-#   others          35 | follow, appears | 174
-#   transformation  0 | becomes-size, merge-split | 909
+#   time            146 | - | 0
+#   pattern         163 | line | 0
+#   others          35 | follow, appears | 175
+#   transformation  0 | becomes-size, merge-split | 877
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
-appears	suggested 2 times (library); I have no word to test it with
+appears	suggested 1 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
 follow	suggested 30 times (library); I have no word to test it with
-line	accounts for 161 cases in study, but cannot be held in play yet
-many	accounts for 234 cases in study, but cannot be held in play yet
+line	accounts for 163 cases in study, but cannot be held in play yet
+many	accounts for 232 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
 near	accounts for 182 cases in study, but cannot be held in play yet
-size	accounts for 81 cases in study, but cannot be held in play yet
+size	accounts for 79 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	983 cases
-unreached:size	875 cases
-unreached:gone	174 cases
-unreached:moved	120 cases
-unreached:other	19 cases
+unreached:stayed	944 cases
+unreached:size	844 cases
+unreached:gone	175 cases
+unreached:moved	111 cases
+unreached:other	18 cases
 unreached:colour	15 cases

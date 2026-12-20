@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 238
+runs 239
 best 1
 mask 6 11 0
 mask 6 12 0
@@ -1753,45 +1753,45 @@ mask 53 60 0
 mask 53 61 0
 mask 53 62 0
 mask 53 63 0
-colour 0 37270 2 0
-shift 1 0 -72 0 19429
-shift 2 0 72 0 14059
-shift 7 0 72 0 8
-colour 1 26226 8 0
-shift 1 1 -6 0 95
-shift 2 1 6 0 61
-shift 7 1 6 0 4
-colour 2 26193 8 0
-shift 1 2 18 0 95
-shift 2 2 -18 0 61
-shift 7 2 -18 0 4
-colour 3 19126 35770 0
-shift 1 3 48 0 10414
-shift 2 3 -48 0 7504
+colour 0 37430 2 0
+shift 1 0 -72 0 19518
+shift 2 0 72 0 14110
+shift 7 0 -72 0 1
+colour 1 26362 8 0
+shift 1 1 -6 0 58
+shift 2 1 6 0 38
+shift 7 1 -6 0 1
+colour 2 26329 8 0
+shift 1 2 18 0 58
+shift 2 2 -18 0 38
+shift 7 2 18 0 1
+colour 3 19220 35923 0
+shift 1 3 48 0 10469
+shift 2 3 -48 0 7535
 shift 7 3 -48 0 6
-colour 4 4588 36541 0
-shift 1 4 552 0 2
-shift 2 4 -480 0 1
+colour 4 4613 36697 0
+shift 1 4 216 0 1
+shift 2 4 -288 0 2
 shift 3 4 0 48 70
 shift 4 4 0 -48 16
-shift 7 4 -480 0 1
-colour 5 19156 36520 0
-shift 1 5 144 0 10444
-shift 2 5 -144 0 7504
+shift 7 4 -288 0 1
+colour 5 19250 36676 0
+shift 1 5 144 0 10499
+shift 2 5 -144 0 7535
 shift 7 5 -144 0 6
-colour 6 37270 36521 0
-shift 1 6 -132 0 19429
-shift 2 6 132 0 14059
-shift 7 6 132 0 8
+colour 6 37430 36677 0
+shift 1 6 -132 0 19518
+shift 2 6 132 0 14110
+shift 7 6 -132 0 1
 colour 7 0 0 0
-colour 8 1678 4 0
-shift 1 8 -96 0 288
-shift 2 8 96 0 283
-shift 3 8 0 -96 394
+colour 8 1684 4 0
+shift 1 8 -96 0 291
+shift 2 8 96 0 284
+shift 3 8 0 -96 396
 shift 4 8 0 96 300
 shift 7 8 96 0 1
-colour 9 2004 4 0
-shift 1 9 -96 0 268
+colour 9 2006 4 0
+shift 1 9 -96 0 270
 shift 2 9 96 0 230
 shift 3 9 0 -96 296
 shift 4 9 0 96 267
@@ -1803,14 +1803,14 @@ shift 3 12 0 -96 7
 shift 4 12 0 96 3
 shift 7 12 0 96 1
 colour 13 0 0 0
-colour 14 3826 0 0
-shift 1 14 -96 0 169
+colour 14 3830 0 0
+shift 1 14 -96 0 172
 shift 2 14 96 0 158
-shift 3 14 0 -96 195
+shift 3 14 0 -96 196
 shift 4 14 0 96 141
 shift 7 14 0 96 2
 colour 15 0 0 0
-onto 36541 0 3
+onto 36697 0 3
 family-here ACT+TOUCH 1
 family-here ACT+ALIGN 1
 family-here TOUCH+BODYAT 1
