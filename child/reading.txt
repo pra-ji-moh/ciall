@@ -323,3 +323,4 @@
 2026-12-20T22:44   likeness on read 128272 stories: 22965 words, 1048576 places words stood in, 726081 word pairs read  SHOWN BOTH, picked the real one: 70.3% picked the swapped one: 0.8% could not tell: 28.9%
 2026-12-21T03:21   likeness on read 128772 stories: 23013 words, 1048576 places words stood in, 728229 word pairs read  SHOWN BOTH, picked the real one: 73.7% picked the swapped one: 0.5% could not tell: 25.9%
 2026-12-21T11:36   likeness on read 128772 stories: 23013 words, 1048576 places words stood in, 728229 word pairs read  SHOWN BOTH, picked the real one: 73.7% picked the swapped one: 0.5% could not tell: 25.9%
+2026-12-21T20:28   likeness on read 129272 stories: 23042 words, 1048576 places words stood in, 729384 word pairs read  SHOWN BOTH, picked the real one: 67.1% picked the swapped one: 0.7% could not tell: 32.3%
