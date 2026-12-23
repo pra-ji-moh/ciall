@@ -1295,3 +1295,8 @@
   from version 74 (one of 11 still standing) it made version 203: SELF_OFF_STOOD 0->1
   development games, two seeds averaged: 8.5 levels, 0.646% (its parent: 11.0, 0.786%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-23 05:03  (building itself: one generation)
+  from version 78 (one of 11 still standing) it made version 204: SELF_TICK_MAX 8u->16u
+  development games, two seeds averaged: 5.5 levels, 0.448% (its parent: 13.5, 0.717%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
