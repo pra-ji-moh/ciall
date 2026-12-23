@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-23 04:07
+# the edge of the child's language, 2026-12-23 12:36
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           108 | near | 643
-#   number          172 | size, many | 0
+#   space           141 | near | 835
+#   number          226 | size, many | 0
 #   body            0 | - | 0
-#   time            70 | - | 0
-#   pattern         74 | line | 0
-#   others          16 | appears, follow | 75
-#   transformation  0 | becomes-size, merge-split | 600
+#   time            80 | - | 0
+#   pattern         98 | line | 0
+#   others          28 | follow, appears | 113
+#   transformation  0 | becomes-size, merge-split | 729
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
-appears	suggested 2 times (library); I have no word to test it with
-becomes-size	suggested 4 times (library); I have no word to test it with
-follow	suggested 13 times (library); I have no word to test it with
-line	accounts for 74 cases in study, but cannot be held in play yet
-many	accounts for 116 cases in study, but cannot be held in play yet
-merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 89 cases in study, but cannot be held in play yet
-size	accounts for 56 cases in study, but cannot be held in play yet
+appears	suggested 1 times (library); I have no word to test it with
+becomes-size	suggested 6 times (library); I have no word to test it with
+follow	suggested 33 times (library); I have no word to test it with
+line	accounts for 98 cases in study, but cannot be held in play yet
+many	accounts for 142 cases in study, but cannot be held in play yet
+merge-split	suggested 4 times (library); I have no word to test it with
+near	accounts for 111 cases in study, but cannot be held in play yet
+size	accounts for 84 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	581 cases
-unreached:size	576 cases
-unreached:gone	75 cases
-unreached:moved	62 cases
-unreached:colour	12 cases
-unreached:other	12 cases
+unreached:stayed	728 cases
+unreached:size	710 cases
+unreached:gone	113 cases
+unreached:moved	107 cases
+unreached:colour	10 cases
+unreached:other	9 cases
