@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-22 18:06
+# the edge of the child's language, 2026-12-22 23:31
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           39 | near | 171
-#   number          68 | size, many | 0
+#   space           61 | near | 296
+#   number          102 | size, many | 0
 #   body            0 | - | 0
-#   time            29 | - | 0
-#   pattern         36 | line | 0
-#   others          4 | follow, appears | 10
-#   transformation  0 | becomes-size, merge-split | 118
+#   time            43 | - | 0
+#   pattern         49 | line | 0
+#   others          9 | follow, appears | 29
+#   transformation  0 | becomes-size, merge-split | 272
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 2 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
-follow	suggested 29 times (library); I have no word to test it with
-line	accounts for 36 cases in study, but cannot be held in play yet
-many	accounts for 45 cases in study, but cannot be held in play yet
+follow	suggested 30 times (library); I have no word to test it with
+line	accounts for 49 cases in study, but cannot be held in play yet
+many	accounts for 68 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 33 cases in study, but cannot be held in play yet
-size	accounts for 23 cases in study, but cannot be held in play yet
+near	accounts for 49 cases in study, but cannot be held in play yet
+size	accounts for 34 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	143 cases
-unreached:size	113 cases
-unreached:moved	28 cases
-unreached:gone	10 cases
+unreached:size	261 cases
+unreached:stayed	244 cases
+unreached:moved	52 cases
+unreached:gone	29 cases
+unreached:other	8 cases
 unreached:colour	3 cases
-unreached:other	2 cases
