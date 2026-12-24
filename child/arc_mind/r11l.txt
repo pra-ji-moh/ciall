@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 224
+runs 225
 best 2
 mask 0 0 0
 mask 1 0 0
@@ -592,7 +592,6 @@ mask 22 40 0
 mask 22 42 0
 mask 22 43 0
 mask 22 44 0
-mask 22 45 0
 mask 22 47 0
 mask 22 48 0
 mask 22 50 0
@@ -634,8 +633,6 @@ mask 23 40 0
 mask 23 41 0
 mask 23 42 0
 mask 23 43 0
-mask 23 45 0
-mask 23 46 0
 mask 23 48 0
 mask 23 49 0
 mask 23 50 0
@@ -674,7 +671,6 @@ mask 24 41 0
 mask 24 42 0
 mask 24 43 0
 mask 24 44 0
-mask 24 45 0
 mask 24 47 0
 mask 24 48 0
 mask 24 49 0
@@ -804,7 +800,6 @@ mask 28 39 0
 mask 28 41 0
 mask 28 42 0
 mask 28 43 0
-mask 28 44 0
 mask 28 45 0
 mask 28 46 0
 mask 28 47 0
@@ -1064,7 +1059,6 @@ mask 41 48 0
 mask 41 49 0
 mask 41 51 0
 mask 41 52 0
-mask 41 53 0
 mask 42 0 0
 mask 42 28 0
 mask 42 29 0
@@ -1087,8 +1081,6 @@ mask 42 48 0
 mask 42 49 0
 mask 42 50 0
 mask 42 51 0
-mask 42 53 0
-mask 42 54 0
 mask 43 0 0
 mask 43 29 0
 mask 43 32 0
@@ -1150,7 +1142,6 @@ mask 46 42 0
 mask 46 44 0
 mask 46 45 0
 mask 46 47 0
-mask 46 48 0
 mask 46 51 0
 mask 46 54 0
 mask 47 0 0
@@ -1197,7 +1188,6 @@ mask 49 45 0
 mask 49 46 0
 mask 49 47 0
 mask 49 48 0
-mask 49 49 0
 mask 49 53 0
 mask 49 54 0
 mask 49 55 0
@@ -1214,7 +1204,6 @@ mask 50 46 0
 mask 50 47 0
 mask 50 48 0
 mask 50 49 0
-mask 50 50 0
 mask 50 54 0
 mask 51 0 0
 mask 51 36 0
@@ -1229,7 +1218,6 @@ mask 51 45 0
 mask 51 46 0
 mask 51 48 0
 mask 51 49 0
-mask 51 50 0
 mask 52 0 0
 mask 52 35 0
 mask 52 36 0

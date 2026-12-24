@@ -61643,3 +61643,446 @@ when	game	colour	cells	act	family	arg	sightings	if_so	if_not	suggested_by
 2026-12-24 00:29	wa30	0	4	2	touch	7	48	do any of 2 things	do any of 2 things	library
 2026-12-24 00:29	wa30	0	4	2	touch	9	48	do any of 2 things	go	library
 2026-12-24 00:29	wa30	2	20	3	nth	339	48	change size	stay where it is	library
+2026-12-24 06:59	ar25	10	45	1	size	108	22	do any of 145 things	do any of 2 things	its own study
+2026-12-24 06:59	ar25	4	36	4	near	83	19	go	do any of 2 things	library
+2026-12-24 06:59	ar25	4	36	4	near	84	19	go	do any of 2 things	library
+2026-12-24 06:59	ar25	4	36	4	size	36	19	do any of 2 things	go	its own study
+2026-12-24 06:59	ar25	5	103	3	nth	143	48	change colour	move 0 down and -3 across unless something is in the way	library
+2026-12-24 06:59	ar25	5	103	3	ahead	52	48	change colour	move 0 down and -3 across unless something is in the way	library
+2026-12-24 06:59	ar25	5	103	3	line	10	48	move 0 down and -3 across unless something is in the way	change colour	library
+2026-12-24 06:59	ar25	10	18	2	near	68	5	do any of 3 things	do any of 2 things	library
+2026-12-24 06:59	ar25	10	18	2	many	2	5	do any of 3 things	do any of 2 things	its own study
+2026-12-24 06:59	ar25	10	18	2	many	66	5	do any of 3 things	do any of 2 things	its own study
+2026-12-24 06:59	ar25	5	103	1	touch	0	48	change size	do any of 272 things	library
+2026-12-24 06:59	ar25	5	103	1	ahead	0	48	change size	do any of 272 things	library
+2026-12-24 06:59	ar25	5	103	1	ahead	16	48	change size	do any of 272 things	library
+2026-12-24 06:59	ar25	0	1	2	nth	719	48	do any of 3 things	do any of 2 things	library
+2026-12-24 06:59	ar25	4	18	2	nth	280	48	stay where it is	do any of 4 things	library
+2026-12-24 06:59	ar25	5	40	3	nth	226	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	ar25	4	45	4	nth	255	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	ar25	5	40	4	nth	445	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	g50t	0	2649	5	near	148	5	do any of 289 things	change size	library
+2026-12-24 06:59	g50t	0	2649	5	size	331	5	change size	do any of 289 things	its own study
+2026-12-24 06:59	g50t	0	2649	5	many	146	5	do any of 289 things	change size	its own study
+2026-12-24 06:59	g50t	0	2649	1	near	148	5	do any of 289 things	change size	library
+2026-12-24 06:59	g50t	0	2649	1	size	331	5	change size	do any of 289 things	its own study
+2026-12-24 06:59	g50t	0	2649	1	many	146	5	do any of 289 things	change size	its own study
+2026-12-24 06:59	g50t	0	2649	4	near	148	5	stay where it is	change size	library
+2026-12-24 06:59	g50t	0	2649	4	size	331	5	change size	stay where it is	its own study
+2026-12-24 06:59	g50t	0	2649	4	many	146	5	stay where it is	change size	its own study
+2026-12-24 06:59	g50t	0	2649	3	near	148	5	do any of 278 things	change size	library
+2026-12-24 06:59	g50t	0	2649	3	size	331	5	change size	do any of 278 things	its own study
+2026-12-24 06:59	g50t	0	2649	3	many	146	5	do any of 278 things	change size	its own study
+2026-12-24 06:59	g50t	0	2649	2	near	148	5	stay where it is	change size	library
+2026-12-24 06:59	g50t	0	2649	2	line	9	5	stay where it is	change size	library
+2026-12-24 06:59	g50t	0	2649	2	size	331	5	change size	stay where it is	its own study
+2026-12-24 06:59	g50t	9	8	5	near	19	9	move 0 down and 4 across unless something is in the way	move 0 down and -4 across unless something is in the way	library
+2026-12-24 06:59	g50t	9	8	5	near	20	9	move 0 down and 4 across unless something is in the way	move 0 down and -4 across unless something is in the way	library
+2026-12-24 06:59	g50t	9	8	5	near	35	9	move 0 down and -4 across unless something is in the way	move 0 down and 4 across unless something is in the way	library
+2026-12-24 06:59	g50t	9	3	5	near	19	9	do any of 3 things	do any of 2 things	library
+2026-12-24 06:59	g50t	9	3	5	near	20	9	do any of 3 things	do any of 2 things	library
+2026-12-24 06:59	g50t	9	3	5	near	35	9	do any of 2 things	do any of 3 things	library
+2026-12-24 06:59	g50t	9	6	1	size	7	37	do any of 87 things	do any of 2 things	its own study
+2026-12-24 06:59	g50t	8	66	5	size	82	48	stay where it is	change size	its own study
+2026-12-24 06:59	g50t	9	1	5	touch	0	48	do any of 2 things	do any of 39 things	library
+2026-12-24 06:59	g50t	9	1	5	touch	1	48	do any of 2 things	do any of 39 things	library
+2026-12-24 06:59	g50t	9	1	5	touch	5	48	do any of 39 things	do any of 2 things	library
+2026-12-24 06:59	g50t	9	3	2	nth	298	48	do any of 2 things	do any of 67 things	library
+2026-12-24 06:59	g50t	9	1	2	touch	0	48	do any of 2 things	do any of 39 things	library
+2026-12-24 06:59	g50t	9	1	2	touch	1	48	do any of 2 things	do any of 39 things	library
+2026-12-24 06:59	g50t	9	1	2	touch	5	48	do any of 39 things	do any of 2 things	library
+2026-12-24 06:59	g50t	9	4	4	nth	285	48	do any of 2 things	do any of 67 things	library
+2026-12-24 06:59	ka59	4	29	23	size	28	26	do any of 2 things	do any of 70 things	its own study
+2026-12-24 06:59	ka59	4	61	23	size	61	5	do any of 286 things	do any of 2 things	its own study
+2026-12-24 06:59	ka59	4	12	2	size	22	33	do any of 2 things	do any of 70 things	its own study
+2026-12-24 06:59	ka59	4	16	2	line	0	48	do any of 2 things	do any of 70 things	library
+2026-12-24 06:59	ka59	4	16	2	line	14	48	do any of 2 things	do any of 70 things	library
+2026-12-24 06:59	ka59	4	16	2	many	228	48	do any of 2 things	do any of 70 things	its own study
+2026-12-24 06:59	ka59	1	18	4	near	4	7	do any of 7 things	do any of 281 things	library
+2026-12-24 06:59	ka59	1	18	4	line	0	7	do any of 7 things	do any of 281 things	library
+2026-12-24 06:59	ka59	1	18	4	line	4	7	do any of 281 things	do any of 7 things	library
+2026-12-24 06:59	ka59	1	18	4	near	4	8	do any of 7 things	do any of 281 things	library
+2026-12-24 06:59	ka59	1	18	4	near	68	8	do any of 281 things	do any of 7 things	library
+2026-12-24 06:59	ka59	1	18	4	line	0	8	do any of 7 things	do any of 281 things	library
+2026-12-24 06:59	ka59	4	15	1	near	4	6	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	4	15	1	many	80	6	do any of 136 things	change size	its own study
+2026-12-24 06:59	ka59	4	13	4	near	4	9	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	4	13	4	line	0	9	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	4	15	3	near	4	5	do any of 2 things	do any of 136 things	library
+2026-12-24 06:59	ka59	4	15	3	many	80	5	do any of 136 things	do any of 2 things	its own study
+2026-12-24 06:59	ka59	1	308	12	nth	642	48	do any of 289 things	change size	library
+2026-12-24 06:59	ka59	1	308	12	size	308	48	do any of 289 things	change size	its own study
+2026-12-24 06:59	ka59	1	308	12	many	240	48	do any of 289 things	change size	its own study
+2026-12-24 06:59	ka59	4	13	1	near	4	10	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	4	13	1	line	0	10	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	1	27	4	line	0	6	change size	do any of 281 things	library
+2026-12-24 06:59	ka59	1	27	4	line	4	6	do any of 281 things	change size	library
+2026-12-24 06:59	ka59	14	8	6	many	2	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	ka59	14	8	6	many	4	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	ka59	4	16	4	nth	178	48	do any of 2 things	do any of 70 things	library
+2026-12-24 06:59	ka59	4	15	2	near	4	9	change size	do any of 70 things	library
+2026-12-24 06:59	ka59	4	15	2	many	80	9	do any of 70 things	change size	its own study
+2026-12-24 06:59	ka59	1	9	4	nth	258	48	do any of 5 things	do any of 68 things	library
+2026-12-24 06:59	ka59	1	9	4	nth	259	48	do any of 8 things	do any of 68 things	library
+2026-12-24 06:59	ka59	1	9	4	nth	260	48	do any of 13 things	do any of 68 things	library
+2026-12-24 06:59	ka59	4	13	3	near	4	7	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	4	13	3	line	0	7	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	4	15	4	near	4	10	change size	do any of 70 things	library
+2026-12-24 06:59	ka59	4	15	4	many	80	10	do any of 70 things	change size	its own study
+2026-12-24 06:59	ka59	0	3	4	near	66	5	do any of 129 things	do any of 2 things	library
+2026-12-24 06:59	ka59	4	13	2	near	4	7	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	4	13	2	line	0	7	change size	do any of 136 things	library
+2026-12-24 06:59	ka59	1	299	23	nth	272	48	do any of 289 things	change size	library
+2026-12-24 06:59	ka59	4	16	23	touch	14	48	change size	do any of 70 things	library
+2026-12-24 06:59	ka59	4	16	23	ahead	14	48	change size	do any of 70 things	library
+2026-12-24 06:59	ka59	4	16	23	ahead	30	48	change size	do any of 70 things	library
+2026-12-24 06:59	ls20	1	1	1	near	195	7	do any of 2 things	do any of 29 things	library
+2026-12-24 06:59	ls20	1	1	1	line	12	7	do any of 2 things	do any of 29 things	library
+2026-12-24 06:59	ls20	1	1	1	many	200	7	do any of 2 things	do any of 29 things	its own study
+2026-12-24 06:59	ls20	1	1	2	near	148	15	do any of 2 things	do any of 28 things	library
+2026-12-24 06:59	ls20	1	1	2	line	9	15	do any of 2 things	do any of 28 things	library
+2026-12-24 06:59	ls20	1	1	2	many	146	15	do any of 2 things	do any of 28 things	its own study
+2026-12-24 06:59	ls20	11	8	3	near	147	12	go	do any of 73 things	library
+2026-12-24 06:59	ls20	11	8	3	near	148	12	go	do any of 73 things	library
+2026-12-24 06:59	ls20	11	8	3	near	195	12	go	do any of 73 things	library
+2026-12-24 06:59	ls20	1	5	4	near	147	17	do any of 2 things	do any of 15 things	library
+2026-12-24 06:59	ls20	1	5	4	near	195	17	do any of 2 things	do any of 15 things	library
+2026-12-24 06:59	ls20	1	5	4	near	196	17	do any of 2 things	do any of 15 things	library
+2026-12-24 06:59	ls20	1	1	4	near	147	17	do any of 2 things	do any of 17 things	library
+2026-12-24 06:59	ls20	1	1	4	near	195	17	do any of 2 things	do any of 17 things	library
+2026-12-24 06:59	ls20	1	1	4	near	196	17	do any of 2 things	do any of 17 things	library
+2026-12-24 06:59	ls20	8	4	3	nth	160	48	do any of 2 things	do any of 209 things	library
+2026-12-24 06:59	ls20	8	4	3	nth	161	48	do any of 6 things	do any of 209 things	library
+2026-12-24 06:59	ls20	8	4	3	ahead	53	48	do any of 212 things	do any of 4 things	library
+2026-12-24 06:59	ls20	3	1583	2	touch	11	48	change size	do any of 289 things	library
+2026-12-24 06:59	ls20	3	1583	2	nth	143	48	do any of 289 things	change size	library
+2026-12-24 06:59	ls20	3	1583	2	ahead	11	48	change size	do any of 289 things	library
+2026-12-24 06:59	ls20	12	10	4	nth	95	48	go	move 0 down and 5 across unless something is in the way	library
+2026-12-24 06:59	ls20	12	10	4	nth	96	48	go	move 0 down and 5 across unless something is in the way	library
+2026-12-24 06:59	ls20	12	10	4	nth	97	48	go	move 0 down and 5 across unless something is in the way	library
+2026-12-24 06:59	ls20	9	15	4	nth	95	48	go	move 0 down and 5 across unless something is in the way	library
+2026-12-24 06:59	ls20	9	15	4	nth	96	48	go	move 0 down and 5 across unless something is in the way	library
+2026-12-24 06:59	ls20	9	15	4	nth	97	48	go	move 0 down and 5 across unless something is in the way	library
+2026-12-24 06:59	ls20	8	4	4	nth	241	48	do any of 2 things	do any of 209 things	library
+2026-12-24 06:59	ls20	8	4	4	nth	242	48	do any of 6 things	do any of 209 things	library
+2026-12-24 06:59	ls20	8	4	4	ahead	53	48	do any of 212 things	do any of 4 things	library
+2026-12-24 06:59	ls20	8	4	1	nth	652	48	do any of 4 things	do any of 209 things	library
+2026-12-24 06:59	m0r0	5	35	5	touch	0	48	do any of 2 things	do any of 293 things	library
+2026-12-24 06:59	m0r0	5	35	5	touch	8	48	do any of 293 things	do any of 2 things	library
+2026-12-24 06:59	m0r0	5	35	5	nth	180	48	do any of 2 things	do any of 293 things	library
+2026-12-24 06:59	m0r0	5	33	16	nth	258	48	do any of 2 things	do any of 289 things	library
+2026-12-24 06:59	m0r0	5	47	5	near	244	7	change size	do any of 289 things	library
+2026-12-24 06:59	m0r0	5	47	5	size	57	7	change size	do any of 289 things	its own study
+2026-12-24 06:59	m0r0	5	47	5	many	242	7	change size	do any of 289 things	its own study
+2026-12-24 06:59	r11l	1	1	9	many	194	10	do any of 2 things	do any of 2 things	its own study
+2026-12-24 06:59	r11l	5	2763	20	size	2758	17	change size	do any of 206 things	its own study
+2026-12-24 06:59	r11l	1	1	20	line	12	47	do any of 16 things	stay where it is	library
+2026-12-24 06:59	r11l	1	4	20	near	50	8	do any of 6 things	go	library
+2026-12-24 06:59	r11l	1	4	20	line	3	8	do any of 6 things	go	library
+2026-12-24 06:59	r11l	1	1	23	many	20	25	go	move -8 down and 4 across unless something is in the way	its own study
+2026-12-24 06:59	r11l	0	45	9	many	20	6	do any of 2 things	change size	its own study
+2026-12-24 06:59	r11l	5	2783	11	size	2758	6	change size	do any of 209 things	its own study
+2026-12-24 06:59	r11l	15	1	20	many	64	48	do any of 40 things	stay where it is	its own study
+2026-12-24 06:59	r11l	12	20	9	line	15	5	change size	go	library
+2026-12-24 06:59	r11l	12	20	9	many	242	5	change size	go	its own study
+2026-12-24 06:59	r11l	12	20	9	many	244	5	change size	go	its own study
+2026-12-24 06:59	r11l	1	5	9	near	52	5	do any of 2 things	go	library
+2026-12-24 06:59	r11l	1	5	9	many	50	5	do any of 2 things	go	its own study
+2026-12-24 06:59	r11l	1	5	9	many	52	5	do any of 2 things	go	its own study
+2026-12-24 06:59	r11l	0	12	9	near	242	10	go to where it was pointed	go	library
+2026-12-24 06:59	r11l	5	2747	20	size	2758	19	change size	do any of 289 things	its own study
+2026-12-24 06:59	r11l	1	2	20	near	242	9	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	r11l	1	2	20	near	243	9	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	r11l	1	2	20	near	244	9	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	r11l	12	1	23	touch	0	48	do any of 8 things	stay where it is	library
+2026-12-24 06:59	r11l	12	1	23	nth	173	48	do any of 42 things	stay where it is	library
+2026-12-24 06:59	r11l	12	1	23	ahead	0	48	do any of 8 things	stay where it is	library
+2026-12-24 06:59	r11l	12	1	20	nth	308	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	r11l	12	1	20	nth	309	48	do any of 20 things	stay where it is	library
+2026-12-24 06:59	r11l	3	12	11	near	2	14	change size	stay where it is	library
+2026-12-24 06:59	r11l	3	12	11	near	3	14	change size	stay where it is	library
+2026-12-24 06:59	r11l	3	12	11	near	4	14	change size	stay where it is	library
+2026-12-24 06:59	r11l	3	12	6	near	18	6	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	r11l	3	12	6	size	21	6	do any of 2 things	do any of 2 things	its own study
+2026-12-24 06:59	r11l	3	12	6	many	64	6	do any of 2 things	do any of 2 things	its own study
+2026-12-24 06:59	r11l	1	1	14	near	3	11	do any of 12 things	stay where it is	library
+2026-12-24 06:59	r11l	1	1	14	near	52	11	stay where it is	move 8 down and -1 across unless something is in the way	library
+2026-12-24 06:59	r11l	1	1	14	many	2	11	do any of 12 things	stay where it is	its own study
+2026-12-24 06:59	r11l	3	12	14	many	64	8	change size	stay where it is	its own study
+2026-12-24 06:59	r11l	1	2	14	near	195	10	stay where it is	go	library
+2026-12-24 06:59	r11l	1	2	14	near	196	10	stay where it is	go	library
+2026-12-24 06:59	r11l	1	2	14	line	12	10	stay where it is	go	library
+2026-12-24 06:59	r11l	1	2	23	nth	62	48	do any of 26 things	stay where it is	library
+2026-12-24 06:59	r11l	10	115	23	touch	0	48	change size	stay where it is	library
+2026-12-24 06:59	r11l	1	4	23	nth	52	48	do any of 12 things	stay where it is	library
+2026-12-24 06:59	r11l	6	1	14	many	24	8	stay where it is	go to where it was pointed	its own study
+2026-12-24 06:59	r11l	12	1	14	near	52	48	stay where it is	go to where it was pointed	library
+2026-12-24 06:59	r11l	12	1	14	many	50	48	stay where it is	go to where it was pointed	its own study
+2026-12-24 06:59	r11l	12	1	14	many	52	48	stay where it is	go to where it was pointed	its own study
+2026-12-24 06:59	r11l	6	1	18	near	4	5	do any of 2 things	stay where it is	library
+2026-12-24 06:59	r11l	6	1	18	near	52	5	stay where it is	do any of 2 things	library
+2026-12-24 06:59	r11l	6	1	18	line	0	5	do any of 2 things	stay where it is	library
+2026-12-24 06:59	r11l	15	1	18	near	195	47	go	stay where it is	library
+2026-12-24 06:59	r11l	15	1	18	near	196	47	go	stay where it is	library
+2026-12-24 06:59	r11l	15	1	18	many	2	47	go	stay where it is	its own study
+2026-12-24 06:59	r11l	12	1	18	nth	97	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	r11l	1	6	18	size	8	10	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	r11l	1	4	23	near	2	7	do any of 2 things	stay where it is	library
+2026-12-24 06:59	r11l	1	4	23	many	50	7	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	r11l	1	8	6	line	12	10	go	change size	library
+2026-12-24 06:59	r11l	1	8	6	many	194	10	go	change size	its own study
+2026-12-24 06:59	r11l	1	5	23	many	208	10	stay where it is	change size	its own study
+2026-12-24 06:59	r11l	3	6	9	many	2	8	change size	stay where it is	its own study
+2026-12-24 06:59	re86	11	45	5	line	5	17	stay where it is	change colour	library
+2026-12-24 06:59	re86	11	45	5	size	45	17	change colour	stay where it is	its own study
+2026-12-24 06:59	re86	9	53	5	line	5	25	stay where it is	change colour	library
+2026-12-24 06:59	re86	9	53	5	size	53	25	change colour	stay where it is	its own study
+2026-12-24 06:59	re86	4	8	3	many	180	17	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	re86	4	8	3	many	184	17	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	re86	5	3869	5	size	3862	10	do any of 289 things	change size	its own study
+2026-12-24 06:59	re86	4	3	1	near	3	5	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	4	3	1	near	4	5	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	9	1	3	near	194	41	do any of 4 things	stay where it is	library
+2026-12-24 06:59	re86	9	1	3	near	195	41	do any of 4 things	stay where it is	library
+2026-12-24 06:59	re86	9	1	3	line	12	41	do any of 4 things	stay where it is	library
+2026-12-24 06:59	re86	4	3	2	near	2	7	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	9	1	2	many	200	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	re86	9	1	2	many	210	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	re86	13	1	4	nth	154	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	13	1	4	near	194	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	13	1	4	near	195	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	13	1	2	nth	920	48	do any of 24 things	stay where it is	library
+2026-12-24 06:59	re86	15	29	3	size	28	7	do any of 217 things	do any of 2 things	its own study
+2026-12-24 06:59	re86	4	3	2	near	2	5	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	4	3	2	near	3	5	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	4	3	2	near	4	5	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	0	1	3	nth	169	48	stay where it is	go	library
+2026-12-24 06:59	re86	4	3	1	near	4	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	9	13	3	touch	13	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	re86	9	13	3	nth	71	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	re86	9	13	3	ahead	45	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	re86	9	1	1	nth	856	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	re86	12	1	5	nth	6967	48	do any of 22 things	stay where it is	library
+2026-12-24 06:59	re86	12	1	5	many	216	48	do any of 4 things	stay where it is	its own study
+2026-12-24 06:59	re86	5	10	3	many	160	39	do any of 2 things	change size	its own study
+2026-12-24 06:59	re86	5	10	1	near	2	40	do any of 185 things	change size	library
+2026-12-24 06:59	re86	5	10	1	near	3	40	do any of 8 things	change size	library
+2026-12-24 06:59	re86	5	10	1	size	12	40	change size	do any of 108 things	its own study
+2026-12-24 06:59	sb26	2	4	6	near	132	8	go	do any of 7 things	library
+2026-12-24 06:59	sb26	2	4	6	line	8	8	go	do any of 7 things	library
+2026-12-24 06:59	sb26	2	4	6	many	130	8	go	do any of 7 things	its own study
+2026-12-24 06:59	sb26	0	20	10	near	66	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	10	size	20	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	10	many	16	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	4	2404	7	near	132	5	change size	do any of 67 things	library
+2026-12-24 06:59	sb26	4	2404	7	near	227	5	change size	do any of 67 things	library
+2026-12-24 06:59	sb26	4	2404	7	line	8	5	change size	do any of 67 things	library
+2026-12-24 06:59	sb26	8	70	22	near	130	6	change size	do any of 121 things	library
+2026-12-24 06:59	sb26	8	70	22	near	131	6	change size	do any of 121 things	library
+2026-12-24 06:59	sb26	4	552	5	near	132	12	change size	stay where it is	library
+2026-12-24 06:59	sb26	4	552	5	near	227	12	change size	stay where it is	library
+2026-12-24 06:59	sb26	4	552	5	line	2	12	stay where it is	change size	library
+2026-12-24 06:59	sb26	8	70	22	near	130	6	change size	stay where it is	library
+2026-12-24 06:59	sb26	8	70	22	near	131	6	change size	stay where it is	library
+2026-12-24 06:59	sb26	8	70	22	line	0	6	stay where it is	change size	library
+2026-12-24 06:59	sb26	14	16	7	near	132	10	go	do any of 52 things	library
+2026-12-24 06:59	sb26	14	16	7	line	8	10	go	do any of 52 things	library
+2026-12-24 06:59	sb26	14	16	7	many	130	10	go	do any of 52 things	its own study
+2026-12-24 06:59	sb26	8	70	14	near	34	5	stay where it is	change size	library
+2026-12-24 06:59	sb26	8	70	14	near	35	5	stay where it is	change size	library
+2026-12-24 06:59	sb26	8	70	14	near	36	5	stay where it is	change size	library
+2026-12-24 06:59	sb26	0	20	20	near	66	30	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	20	line	2	30	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	0	20	20	size	20	30	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	4	2404	8	near	132	5	change size	stay where it is	library
+2026-12-24 06:59	sb26	4	2404	8	near	227	5	change size	stay where it is	library
+2026-12-24 06:59	sb26	4	2404	8	line	8	5	change size	stay where it is	library
+2026-12-24 06:59	sb26	4	2404	13	near	132	5	change size	stay where it is	library
+2026-12-24 06:59	sb26	4	2404	13	near	227	5	change size	stay where it is	library
+2026-12-24 06:59	sb26	4	2404	13	line	8	5	change size	stay where it is	library
+2026-12-24 06:59	sb26	0	20	17	near	66	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	17	line	2	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	0	20	17	size	20	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	16	near	66	42	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	16	line	2	42	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	0	20	16	size	20	42	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	14	near	66	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	14	size	20	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	14	many	16	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	8	70	5	near	130	12	change size	stay where it is	library
+2026-12-24 06:59	sb26	8	70	5	near	131	12	change size	stay where it is	library
+2026-12-24 06:59	sb26	8	70	19	near	130	10	change size	stay where it is	library
+2026-12-24 06:59	sb26	8	70	19	near	131	10	change size	stay where it is	library
+2026-12-24 06:59	sb26	8	16	7	line	2	10	do any of 122 things	go	library
+2026-12-24 06:59	sb26	8	16	7	many	34	10	do any of 122 things	go	its own study
+2026-12-24 06:59	sb26	8	70	20	near	130	13	change size	stay where it is	library
+2026-12-24 06:59	sb26	8	70	20	near	131	13	change size	stay where it is	library
+2026-12-24 06:59	sb26	6	16	7	line	3	12	go	stay where it is	library
+2026-12-24 06:59	sb26	6	16	7	many	50	12	go	stay where it is	its own study
+2026-12-24 06:59	sb26	6	16	7	many	52	12	go	stay where it is	its own study
+2026-12-24 06:59	sb26	8	70	23	near	34	13	stay where it is	change size	library
+2026-12-24 06:59	sb26	8	70	23	near	35	13	stay where it is	change size	library
+2026-12-24 06:59	sb26	8	70	23	near	36	13	stay where it is	change size	library
+2026-12-24 06:59	sb26	0	20	23	near	66	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	23	size	20	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	23	many	8	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	2	55	17	near	228	13	do any of 2 things	do any of 145 things	library
+2026-12-24 06:59	sb26	2	55	17	many	226	13	do any of 2 things	do any of 145 things	its own study
+2026-12-24 06:59	sb26	2	55	17	many	228	13	do any of 2 things	do any of 145 things	its own study
+2026-12-24 06:59	sb26	0	20	6	near	66	7	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	6	line	2	7	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	0	20	6	size	20	7	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	5	near	66	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	5	size	20	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	5	many	16	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	19	near	66	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	19	size	20	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	19	many	8	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	22	near	66	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	0	20	22	size	20	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	0	20	22	many	8	48	do any of 2 things	stay where it is	its own study
+2026-12-24 06:59	sb26	2	4	10	touch	3	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	2	4	10	nth	1047	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	2	4	10	ahead	36	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	2	48	10	touch	3	48	do any of 145 things	stay where it is	library
+2026-12-24 06:59	sb26	2	48	10	touch	8	48	stay where it is	do any of 145 things	library
+2026-12-24 06:59	sb26	2	48	10	nth	1233	48	stay where it is	stay where it is	library
+2026-12-24 06:59	sb26	4	168	16	near	131	17	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	4	168	16	near	132	17	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	4	168	16	line	8	17	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	4	156	10	nth	52	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	4	156	22	near	131	8	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	4	156	22	near	132	8	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	4	156	22	line	8	8	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sb26	4	156	16	near	130	13	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	4	156	16	near	131	13	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	4	156	16	near	132	13	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sb26	12	16	14	touch	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	12	16	14	touch	4	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	sb26	12	16	14	ahead	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	11	16	22	touch	0	48	do any of 86 things	stay where it is	library
+2026-12-24 06:59	sb26	11	16	22	touch	4	48	stay where it is	do any of 86 things	library
+2026-12-24 06:59	sb26	11	16	22	nth	30	48	stay where it is	stay where it is	library
+2026-12-24 06:59	sb26	2	54	10	near	228	9	do any of 2 things	do any of 145 things	library
+2026-12-24 06:59	sb26	2	54	10	line	14	9	do any of 2 things	do any of 145 things	library
+2026-12-24 06:59	sb26	2	54	10	many	226	9	do any of 2 things	do any of 145 things	its own study
+2026-12-24 06:59	sb26	8	16	14	nth	82	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	14	16	14	nth	84	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	9	16	23	touch	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	9	16	23	touch	4	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	sb26	9	16	23	ahead	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	6	16	16	touch	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	6	16	16	touch	4	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	sb26	6	16	16	ahead	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	14	16	20	touch	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	14	16	20	touch	4	48	stay where it is	do any of 3 things	library
+2026-12-24 06:59	sb26	14	16	20	ahead	0	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sb26	11	16	14	nth	98	48	do any of 3 things	stay where it is	library
+2026-12-24 06:59	sc25	14	64	2	size	68	5	do any of 2 things	do any of 281 things	its own study
+2026-12-24 06:59	sc25	2	9	11	near	84	34	do any of 281 things	do any of 6 things	library
+2026-12-24 06:59	sc25	2	9	11	line	5	34	do any of 281 things	do any of 6 things	library
+2026-12-24 06:59	sc25	2	9	11	many	48	34	move 5 down and -5 across unless something is in the way	do any of 284 things	its own study
+2026-12-24 06:59	sc25	2	9	11	near	84	48	do any of 264 things	do any of 3 things	library
+2026-12-24 06:59	sc25	2	9	11	line	5	48	do any of 264 things	do any of 6 things	library
+2026-12-24 06:59	sc25	2	9	11	many	48	48	move 5 down and -5 across unless something is in the way	do any of 267 things	its own study
+2026-12-24 06:59	sc25	0	9	6	near	228	28	go	do any of 3 things	library
+2026-12-24 06:59	sc25	0	9	6	many	226	28	go	do any of 3 things	its own study
+2026-12-24 06:59	sc25	0	9	6	many	228	28	go	do any of 3 things	its own study
+2026-12-24 06:59	sc25	14	8	3	touch	0	48	do any of 2 things	do any of 277 things	library
+2026-12-24 06:59	sc25	14	8	3	touch	3	48	do any of 277 things	do any of 2 things	library
+2026-12-24 06:59	sc25	14	8	3	touch	5	48	do any of 2 things	do any of 277 things	library
+2026-12-24 06:59	sc25	14	8	2	touch	0	48	do any of 2 things	do any of 277 things	library
+2026-12-24 06:59	sc25	14	8	2	touch	3	48	do any of 277 things	do any of 2 things	library
+2026-12-24 06:59	sc25	14	8	2	touch	5	48	do any of 2 things	do any of 277 things	library
+2026-12-24 06:59	sc25	14	48	11	touch	0	48	do any of 281 things	do any of 285 things	library
+2026-12-24 06:59	sc25	14	48	11	touch	9	48	do any of 285 things	do any of 277 things	library
+2026-12-24 06:59	sc25	14	48	11	touch	10	48	do any of 285 things	do any of 281 things	library
+2026-12-24 06:59	sc25	14	8	1	touch	0	48	do any of 2 things	do any of 277 things	library
+2026-12-24 06:59	sc25	14	8	1	touch	3	48	do any of 277 things	do any of 2 things	library
+2026-12-24 06:59	sc25	14	8	1	touch	5	48	do any of 2 things	do any of 277 things	library
+2026-12-24 06:59	sp80	9	64	5	size	96	6	do any of 69 things	do any of 2 things	its own study
+2026-12-24 06:59	sp80	9	64	1	many	178	8	do any of 69 things	do any of 4 things	its own study
+2026-12-24 06:59	sp80	9	64	1	many	180	8	do any of 69 things	do any of 4 things	its own study
+2026-12-24 06:59	sp80	8	160	6	size	160	48	do any of 2 things	do any of 2 things	its own study
+2026-12-24 06:59	sp80	9	96	16	nth	116	48	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	sp80	8	80	5	nth	35	48	do any of 4 things	stay where it is	library
+2026-12-24 06:59	sp80	8	80	5	nth	36	48	do any of 4 things	stay where it is	library
+2026-12-24 06:59	sp80	8	80	5	nth	37	48	do any of 4 things	stay where it is	library
+2026-12-24 06:59	sp80	9	96	1	many	178	48	do any of 69 things	do any of 3 things	its own study
+2026-12-24 06:59	sp80	9	96	1	many	180	48	do any of 69 things	do any of 3 things	its own study
+2026-12-24 06:59	sp80	8	80	2	nth	113	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sp80	8	80	2	ahead	9	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sp80	8	80	2	ahead	12	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sp80	8	64	6	nth	247	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sp80	8	96	1	touch	9	48	stay where it is	stay where it is	library
+2026-12-24 06:59	sp80	8	96	1	nth	410	48	stay where it is	do any of 137 things	library
+2026-12-24 06:59	sp80	8	96	1	nth	411	48	stay where it is	do any of 137 things	library
+2026-12-24 06:59	sp80	8	64	2	nth	225	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sp80	8	64	2	ahead	9	48	do any of 2 things	stay where it is	library
+2026-12-24 06:59	sp80	8	64	2	ahead	12	48	stay where it is	do any of 2 things	library
+2026-12-24 06:59	sp80	8	176	6	near	147	22	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	sp80	8	176	6	near	148	22	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	sp80	8	176	6	near	194	22	do any of 2 things	do any of 2 things	library
+2026-12-24 06:59	tr87	7	5	2	line	3	8	do any of 2 things	do any of 3 things	library
+2026-12-24 06:59	tr87	7	5	2	size	6	8	do any of 222 things	change size	its own study
+2026-12-24 06:59	tr87	7	5	2	many	168	8	do any of 3 things	do any of 2 things	its own study
+2026-12-24 06:59	tr87	7	5	3	line	3	8	do any of 2 things	do any of 3 things	library
+2026-12-24 06:59	tr87	7	5	3	size	6	8	do any of 222 things	change size	its own study
+2026-12-24 06:59	tr87	7	5	3	many	168	8	do any of 3 things	do any of 2 things	its own study
+2026-12-24 06:59	tr87	7	5	1	line	3	8	do any of 2 things	do any of 3 things	library
+2026-12-24 06:59	tr87	7	5	1	size	6	8	do any of 222 things	change size	its own study
+2026-12-24 06:59	tr87	7	5	1	many	168	8	do any of 3 things	do any of 2 things	its own study
+2026-12-24 06:59	tr87	5	15	1	many	8	29	do any of 2 things	do any of 181 things	its own study
+2026-12-24 06:59	tr87	5	15	2	many	8	48	do any of 2 things	do any of 181 things	its own study
+2026-12-24 06:59	tr87	5	14	2	near	4	16	do any of 2 things	do any of 213 things	library
+2026-12-24 06:59	tr87	5	14	2	line	0	16	do any of 2 things	do any of 213 things	library
+2026-12-24 06:59	tr87	5	14	2	many	4	16	do any of 2 things	do any of 213 things	its own study
+2026-12-24 06:59	tr87	5	14	1	near	4	11	do any of 2 things	do any of 213 things	library
+2026-12-24 06:59	tr87	5	14	1	line	0	11	do any of 2 things	do any of 213 things	library
+2026-12-24 06:59	tr87	5	14	1	many	4	11	do any of 2 things	do any of 213 things	its own study
+2026-12-24 06:59	tr87	7	6	4	line	3	9	do any of 77 things	do any of 3 things	library
+2026-12-24 06:59	tr87	7	6	4	size	6	9	do any of 77 things	do any of 3 things	its own study
+2026-12-24 06:59	tr87	7	6	4	many	168	9	do any of 3 things	do any of 77 things	its own study
+2026-12-24 06:59	tr87	5	19	2	line	0	17	do any of 2 things	do any of 213 things	library
+2026-12-24 06:59	tr87	5	19	2	many	2	17	do any of 2 things	do any of 213 things	its own study
+2026-12-24 06:59	tr87	5	19	2	many	4	17	do any of 2 things	do any of 213 things	its own study
+2026-12-24 06:59	tr87	5	16	2	line	0	19	do any of 2 things	do any of 255 things	library
+2026-12-24 06:59	tr87	5	16	2	many	8	19	do any of 2 things	do any of 255 things	its own study
+2026-12-24 06:59	tr87	5	17	1	line	0	18	do any of 2 things	do any of 255 things	library
+2026-12-24 06:59	tr87	5	16	1	line	0	23	do any of 2 things	do any of 212 things	library
+2026-12-24 06:59	tr87	5	16	1	many	8	23	do any of 2 things	do any of 212 things	its own study
+2026-12-24 06:59	tr87	7	7	1	line	0	23	do any of 2 things	do any of 27 things	library
+2026-12-24 06:59	tr87	7	7	1	many	8	23	do any of 2 things	do any of 27 things	its own study
+2026-12-24 06:59	tr87	5	19	1	near	4	28	do any of 2 things	do any of 213 things	library
+2026-12-24 06:59	tr87	5	19	1	line	0	28	do any of 2 things	do any of 213 things	library
+2026-12-24 06:59	tr87	5	19	1	many	4	28	do any of 2 things	do any of 213 things	its own study
+2026-12-24 06:59	tr87	7	6	1	line	0	11	do any of 6 things	do any of 37 things	library
+2026-12-24 06:59	tr87	7	6	1	many	8	11	do any of 6 things	do any of 37 things	its own study
+2026-12-24 06:59	tr87	7	1	1	nth	187	48	move -2 down and -4 across unless something is in the way	do any of 307 things	library
+2026-12-24 06:59	tr87	7	1	1	nth	188	48	move -2 down and -4 across unless something is in the way	do any of 275 things	library
+2026-12-24 06:59	tr87	7	1	1	nth	189	48	move -2 down and -4 across unless something is in the way	do any of 236 things	library
+2026-12-24 06:59	tr87	7	4	1	nth	68	48	do any of 2 things	move -2 down and -3 across unless something is in the way	library
+2026-12-24 06:59	tr87	7	4	1	nth	69	48	do any of 2 things	move -2 down and -3 across unless something is in the way	library
+2026-12-24 06:59	tr87	7	4	1	nth	70	48	do any of 2 things	move -2 down and -3 across unless something is in the way	library
+2026-12-24 06:59	tr87	7	4	1	nth	58	48	do any of 3 things	do any of 3 things	library
+2026-12-24 06:59	tr87	7	4	1	nth	59	48	do any of 3 things	do any of 3 things	library
+2026-12-24 06:59	tr87	7	4	1	nth	60	48	do any of 3 things	do any of 3 things	library
+2026-12-24 06:59	tr87	7	4	2	line	0	45	do any of 2 things	do any of 14 things	library
+2026-12-24 06:59	tr87	7	1	2	nth	198	48	do any of 10 things	do any of 136 things	library
+2026-12-24 06:59	tr87	7	1	2	nth	199	48	do any of 10 things	do any of 88 things	library
+2026-12-24 06:59	tr87	7	1	2	nth	200	48	do any of 10 things	do any of 74 things	library
+2026-12-24 06:59	tr87	5	17	2	line	0	23	do any of 2 things	do any of 216 things	library
+2026-12-24 06:59	tr87	7	7	2	nth	17	48	move 2 down and -3 across unless something is in the way	do any of 39 things	library
+2026-12-24 06:59	tr87	7	7	2	nth	18	48	move 2 down and -3 across unless something is in the way	do any of 39 things	library
+2026-12-24 06:59	tr87	7	7	2	nth	19	48	do any of 28 things	do any of 4 things	library
+2026-12-24 06:59	tr87	7	6	2	line	0	21	do any of 2 things	do any of 14 things	library
+2026-12-24 06:59	tr87	1	64	2	nth	58	48	do any of 2 things	do any of 110 things	library
+2026-12-24 06:59	tr87	1	59	3	near	3	5	do any of 2 things	do any of 253 things	library
+2026-12-24 06:59	tr87	1	59	3	near	4	5	do any of 2 things	do any of 253 things	library
+2026-12-24 06:59	tr87	1	59	3	many	2	5	do any of 2 things	do any of 253 things	its own study
+2026-12-24 06:59	tr87	7	3	1	nth	103	48	do any of 14 things	do any of 4 things	library
+2026-12-24 06:59	tr87	7	3	1	nth	104	48	do any of 14 things	do any of 4 things	library
+2026-12-24 06:59	tr87	7	3	1	nth	105	48	do any of 14 things	do any of 4 things	library
+2026-12-24 06:59	tr87	7	3	2	nth	85	48	do any of 16 things	do any of 2 things	library
+2026-12-24 06:59	tr87	7	3	2	nth	86	48	do any of 16 things	do any of 2 things	library
+2026-12-24 06:59	tr87	7	3	2	nth	87	48	do any of 16 things	do any of 2 things	library
