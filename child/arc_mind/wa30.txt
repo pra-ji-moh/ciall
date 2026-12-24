@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 267
+runs 268
 best 0
 mask 24 44 0
 mask 24 45 0
@@ -121,17 +121,17 @@ mask 63 60 0
 mask 63 61 0
 mask 63 62 0
 mask 63 63 0
-colour 0 194946 14291 0
-shift 1 0 -22 -6 1
-shift 2 0 28 0 1
-shift 3 0 0 -28 1
-shift 4 0 6 22 1
-colour 1 192627 113951 0
-shift 1 1 64 0 12
-shift 2 1 -64 0 138
-shift 3 1 0 64 17
+colour 0 196104 14370 0
+shift 1 0 -16 0 2
+shift 2 0 22 6 1
+shift 3 0 6 -22 1
+shift 4 0 0 16 1
+colour 1 193733 114510 0
+shift 1 1 64 0 114
+shift 2 1 -64 0 73
+shift 3 1 0 64 2
 shift 4 1 0 -64 5
-colour 2 11 1416 0
+colour 2 11 1426 0
 shift 3 2 0 42 5
 shift 4 2 0 -42 6
 colour 3 11 0 0
@@ -148,22 +148,22 @@ colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
 colour 8 0 0 0
-colour 9 11750 3873 0
-shift 1 9 -16 0 2619
+colour 9 11758 3887 0
+shift 1 9 -16 0 2620
 shift 2 9 16 0 3350
-shift 3 9 0 -16 81
-shift 4 9 0 16 122
+shift 3 9 0 -16 84
+shift 4 9 0 16 126
 colour 10 0 0 0
 colour 11 0 0 0
 colour 12 0 0 0
 colour 13 0 0 0
-colour 14 207520 0 0
-shift 1 14 -42 6 1
-shift 2 14 36 0 1
-shift 3 14 0 -36 1
-shift 4 14 -6 42 1
+colour 14 208701 0 0
+shift 1 14 -48 0 2
+shift 2 14 42 -6 1
+shift 3 14 -6 -42 1
+shift 4 14 0 48 1
 colour 15 0 0 0
-onto 117825 0 3
+onto 118398 0 3
 kind 536870917 1 1
 kind 536870914 1 1
 kind 536870916 1 1
