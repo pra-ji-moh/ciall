@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 245
+runs 246
 best 1
 mask 6 11 0
 mask 6 12 0
@@ -1753,48 +1753,48 @@ mask 53 60 0
 mask 53 61 0
 mask 53 62 0
 mask 53 63 0
-colour 0 38549 2 0
-shift 1 0 -72 0 20118
-shift 2 0 72 0 14479
-shift 7 0 -72 0 1
-colour 1 27337 8 0
-shift 1 1 -6 0 58
-shift 2 1 6 0 38
-shift 7 1 -6 0 1
-colour 2 27304 8 0
-shift 1 2 18 0 58
-shift 2 2 -18 0 38
-shift 7 2 18 0 1
-colour 3 19880 37000 0
-shift 1 3 48 0 10832
-shift 2 3 -48 0 7760
-shift 7 3 -48 0 6
-colour 4 4796 37792 0
-shift 1 4 216 0 1
-shift 2 4 -288 0 2
+colour 0 38762 2 0
+shift 1 0 -72 0 20229
+shift 2 0 72 0 14551
+shift 7 0 72 0 2
+colour 1 27526 8 0
+shift 1 1 -6 0 70
+shift 2 1 6 0 48
+shift 7 1 6 0 2
+colour 2 27493 8 0
+shift 1 2 18 0 70
+shift 2 2 -18 0 48
+shift 7 2 -18 0 2
+colour 3 20006 37206 0
+shift 1 3 48 0 10898
+shift 2 3 -48 0 7804
+shift 7 3 -48 0 1
+colour 4 4832 38001 0
+shift 1 4 504 0 1
+shift 2 4 -504 0 3
 shift 3 4 0 48 70
 shift 4 4 0 -48 16
-shift 7 4 -288 0 1
-colour 5 19910 37771 0
-shift 1 5 144 0 10862
-shift 2 5 -144 0 7760
-shift 7 5 -144 0 6
-colour 6 38549 37772 0
-shift 1 6 -132 0 20118
-shift 2 6 132 0 14479
-shift 7 6 -132 0 1
+shift 7 4 504 0 1
+colour 5 20036 37980 0
+shift 1 5 144 0 10928
+shift 2 5 -144 0 7804
+shift 7 5 -144 0 1
+colour 6 38762 37981 0
+shift 1 6 -132 0 20229
+shift 2 6 132 0 14551
+shift 7 6 132 0 2
 colour 7 0 0 0
-colour 8 1720 4 0
-shift 1 8 -96 0 309
-shift 2 8 96 0 290
-shift 3 8 0 -96 408
+colour 8 1726 4 0
+shift 1 8 -96 0 312
+shift 2 8 96 0 291
+shift 3 8 0 -96 410
 shift 4 8 0 96 300
 shift 7 8 96 0 1
-colour 9 2021 4 0
-shift 1 9 -96 0 282
+colour 9 2024 4 0
+shift 1 9 -96 0 284
 shift 2 9 96 0 230
 shift 3 9 0 -96 296
-shift 4 9 0 96 270
+shift 4 9 0 96 271
 shift 7 9 0 -96 1
 colour 10 0 0 0
 colour 11 0 0 0
@@ -1803,14 +1803,14 @@ shift 3 12 0 -96 7
 shift 4 12 0 96 3
 shift 7 12 0 96 1
 colour 13 0 0 0
-colour 14 3854 0 0
-shift 1 14 -96 0 190
+colour 14 3858 0 0
+shift 1 14 -96 0 193
 shift 2 14 96 0 158
-shift 3 14 0 -96 202
+shift 3 14 0 -96 203
 shift 4 14 0 96 141
 shift 7 14 0 96 2
 colour 15 0 0 0
-onto 37792 0 3
+onto 38001 0 3
 family-here ACT+TOUCH 1
 family-here ACT+ALIGN 1
 family-here TOUCH+BODYAT 1

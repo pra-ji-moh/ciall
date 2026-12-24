@@ -1303,3 +1303,6 @@
 
 2026-12-23 19:48  (building itself: one generation)
   from version 69 it made a version it had already made (combined 69 and 74); it tries again next time
+
+2026-12-24 00:39  (building itself: one generation)
+  from version 71 it made a version it had already made (combined 71 and 195); it tries again next time
