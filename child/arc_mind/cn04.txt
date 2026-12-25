@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 230
+runs 231
 best 1
 mask 0 16 0
 mask 0 17 0
@@ -33,12 +33,48 @@ mask 0 44 0
 mask 0 45 0
 mask 0 46 0
 mask 0 47 0
-colour 0 46553 1941 1
-shift 1 0 -405 0 5
-shift 2 0 405 0 7
-shift 3 0 0 -405 9
-shift 4 0 0 432 2
-shift 5 0 432 -864 1
+mask 32 41 1
+mask 32 42 1
+mask 32 43 1
+mask 32 47 1
+mask 32 48 1
+mask 32 49 1
+mask 33 41 1
+mask 33 42 1
+mask 33 43 1
+mask 33 47 1
+mask 33 48 1
+mask 33 49 1
+mask 34 41 1
+mask 34 42 1
+mask 34 43 1
+mask 34 47 1
+mask 34 48 1
+mask 34 49 1
+mask 38 41 1
+mask 38 42 1
+mask 38 43 1
+mask 38 47 1
+mask 38 48 1
+mask 38 49 1
+mask 39 41 1
+mask 39 42 1
+mask 39 43 1
+mask 39 47 1
+mask 39 48 1
+mask 39 49 1
+mask 40 41 1
+mask 40 42 1
+mask 40 43 1
+mask 40 47 1
+mask 40 48 1
+mask 40 49 1
+colour 0 47215 1954 1
+shift 1 0 -432 0 1
+shift 2 0 405 0 3
+shift 3 0 0 -432 1
+shift 4 0 0 405 7
+shift 5 0 567 -567 1
 colour 1 0 0 0
 colour 2 0 0 0
 colour 3 0 0 0
@@ -46,38 +82,37 @@ colour 4 0 0 0
 colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
-colour 8 49123 6 0
-shift 1 8 -54 0 341
-shift 2 8 54 0 341
-shift 3 8 0 -54 256
-shift 4 8 0 54 1258
-shift 5 8 162 0 1
+colour 8 49827 6 0
+shift 1 8 -54 0 456
+shift 2 8 54 0 441
+shift 3 8 0 -54 364
+shift 4 8 0 54 1342
+shift 5 8 -108 108 1
 colour 9 0 22 0
-colour 10 43334 6082 2
-shift 1 10 459 0 5
-shift 2 10 -459 0 7
-shift 3 10 0 459 9
-shift 4 10 0 -486 2
-shift 5 10 -594 864 1
+colour 10 43970 6143 2
+shift 1 10 486 0 1
+shift 2 10 -459 0 2
+shift 3 10 0 459 7
+shift 4 10 0 -459 6
+shift 5 10 0 -459 1
 colour 11 2 78 0
 shift 2 11 54 0 1
 shift 4 11 27 -27 1
-colour 12 591 582 0
+colour 12 592 582 0
 shift 1 12 27 0 1
-shift 2 12 -27 0 2
+shift 2 12 -27 0 3
 shift 3 12 0 -54 1
 shift 4 12 -27 -27 2
 shift 5 12 27 0 1
 colour 13 0 0 0
-colour 14 182 797 0
+colour 14 183 817 0
 shift 1 14 27 0 1
-shift 2 14 -108 0 1
+shift 2 14 -27 0 1
 shift 3 14 0 27 1
 shift 4 14 0 -27 1
 shift 5 14 -135 -27 1
 colour 15 0 3 0
-onto 7350 2 4
-widened 2
+onto 7411 2 3
 kind 11309 1 1
 kind 5359 1 1
 kind 536870917 1 1
