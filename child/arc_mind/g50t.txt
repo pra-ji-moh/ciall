@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 417
+runs 418
 best 0
 mask 63 0 0
 mask 63 1 0
@@ -67,14 +67,14 @@ mask 63 62 0
 mask 63 63 0
 colour 0 0 0 0
 colour 1 0 0 0
-colour 2 19070 0 0
+colour 2 19120 0 0
 shift 1 2 0 144 1
 shift 2 2 0 -144 1
 shift 3 2 144 0 2
 shift 4 2 144 0 1
 colour 3 0 0 0
 colour 4 0 0 0
-colour 5 336064 0 0
+colour 5 336854 0 0
 shift 1 5 144 0 6
 shift 2 5 -144 0 29
 shift 3 5 0 144 16
@@ -83,11 +83,11 @@ shift 5 5 144 0 13
 colour 6 0 0 0
 colour 7 0 0 0
 colour 8 0 0 0
-colour 9 444742 0 0
-shift 1 9 -144 0 41502
-shift 2 9 144 0 154928
-shift 3 9 0 -144 38314
-shift 4 9 0 144 120066
+colour 9 445822 0 0
+shift 1 9 -144 0 41593
+shift 2 9 144 0 155301
+shift 3 9 0 -144 38397
+shift 4 9 0 144 120373
 shift 5 9 -144 44 2
 colour 10 0 0 0
 colour 11 0 0 0
