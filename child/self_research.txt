@@ -1311,3 +1311,8 @@
   from version 76 (one of 11 still standing) it made version 205: SELF_KEEP_ACTS 40u->24u; SELF_SKIP_TAU 0.75->0.5
   development games, two seeds averaged: 3.0 levels, 0.350% (its parent: 11.0, 0.786%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-25 01:51  (building itself: one generation)
+  from version 73 (one of 11 still standing) it made version 206: SELF_RESTLESS_WINDOW 24u->8u
+  development games, two seeds averaged: 3.5 levels, 0.407% (its parent: 13.5, 0.717%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
