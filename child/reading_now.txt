@@ -1,33 +1,33 @@
-134472 stories; the last 200 are never read, and it is tested on them
+134972 stories; the last 200 are never read, and it is tested on them
 
   likeness on  read  100 stories:  1500 words,   9026 places words stood in,   7737 word pairs read
-      never-read sentences it could judge: 1095 of 3258 (the rest hold a word it has never met)
-      real sentences it said were its language:       35.6%
-      swapped sentences it said were not:             91.9%
-      told the real one from the swapped one:         28.3%
-      SHOWN BOTH, picked the real one:  88.4%   picked the swapped one:  5.9%   could not tell:  5.7%
+      never-read sentences it could judge: 1251 of 2726 (the rest hold a word it has never met)
+      real sentences it said were its language:       46.0%
+      swapped sentences it said were not:             90.9%
+      told the real one from the swapped one:         37.3%
+      SHOWN BOTH, picked the real one:  90.4%   picked the swapped one:  2.9%   could not tell:  6.7%
   likeness on  read  400 stories:  3240 words,  29112 places words stood in,  23477 word pairs read
-      never-read sentences it could judge: 2063 of 3254 (the rest hold a word it has never met)
-      real sentences it said were its language:       69.6%
-      swapped sentences it said were not:             51.3%
-      told the real one from the swapped one:         22.3%
-      SHOWN BOTH, picked the real one:  88.8%   picked the swapped one:  2.4%   could not tell:  8.9%
+      never-read sentences it could judge: 1927 of 2725 (the rest hold a word it has never met)
+      real sentences it said were its language:       73.7%
+      swapped sentences it said were not:             46.6%
+      told the real one from the swapped one:         21.1%
+      SHOWN BOTH, picked the real one:  89.7%   picked the swapped one:  2.1%   could not tell:  8.1%
   likeness on  read 1000 stories:  4851 words,  60795 places words stood in,  46319 word pairs read
-      never-read sentences it could judge: 2494 of 3252 (the rest hold a word it has never met)
-      real sentences it said were its language:       87.6%
-      swapped sentences it said were not:             23.5%
-      told the real one from the swapped one:         12.1%
-      SHOWN BOTH, picked the real one:  86.8%   picked the swapped one:  1.8%   could not tell: 11.4%
-  likeness on  read 134272 stories: 23364 words, 1048576 places words stood in, 743955 word pairs read
-      never-read sentences it could judge: 3214 of 3250 (the rest hold a word it has never met)
-      real sentences it said were its language:       99.6%
-      swapped sentences it said were not:              5.2%
-      told the real one from the swapped one:          4.8%
-      SHOWN BOTH, picked the real one:  69.3%   picked the swapped one:  0.4%   could not tell: 30.3%
+      never-read sentences it could judge: 2369 of 2725 (the rest hold a word it has never met)
+      real sentences it said were its language:       90.6%
+      swapped sentences it said were not:             18.4%
+      told the real one from the swapped one:          9.5%
+      SHOWN BOTH, picked the real one:  88.7%   picked the swapped one:  1.4%   could not tell:  9.8%
+  likeness on  read 134772 stories: 23417 words, 1048576 places words stood in, 746016 word pairs read
+      never-read sentences it could judge: 2723 of 2725 (the rest hold a word it has never met)
+      real sentences it said were its language:      100.0%
+      swapped sentences it said were not:              3.6%
+      told the real one from the swapped one:          3.5%
+      SHOWN BOTH, picked the real one:  67.4%   picked the swapped one:  0.4%   could not tell: 32.2%
 
-  likeness off read 134272 stories: 23364 words,      0 places words stood in, 743955 word pairs read
-      never-read sentences it could judge: 3214 of 3250 (the rest hold a word it has never met)
-      real sentences it said were its language:       80.8%
-      swapped sentences it said were not:             75.5%
-      told the real one from the swapped one:         56.6%
-      SHOWN BOTH, picked the real one:  69.3%   picked the swapped one:  0.4%   could not tell: 30.3%
+  likeness off read 134772 stories: 23417 words,      0 places words stood in, 746016 word pairs read
+      never-read sentences it could judge: 2723 of 2725 (the rest hold a word it has never met)
+      real sentences it said were its language:       89.9%
+      swapped sentences it said were not:             70.6%
+      told the real one from the swapped one:         60.7%
+      SHOWN BOTH, picked the real one:  67.4%   picked the swapped one:  0.4%   could not tell: 32.2%

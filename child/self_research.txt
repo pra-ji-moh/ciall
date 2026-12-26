@@ -1324,3 +1324,6 @@
   from version 61 (one of 11 still standing) it made version 207: SELF_OFF_UNMASK 0->1; SELF_TIE_MODE 1u->0u; SELF_DEATH_RETRIES 10u->3u
   development games, two seeds averaged: 7.0 levels, 0.365% (its parent: 11.5, 0.730%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-26 10:24  (building itself: one generation)
+  from version 76 it made a version it had already made (combined 76 and 195); it tries again next time
