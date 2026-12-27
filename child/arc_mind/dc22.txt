@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 210
+runs 211
 best 2
 mask 63 0 0
 mask 63 1 0
@@ -67,11 +67,11 @@ mask 63 62 0
 mask 63 63 0
 colour 0 0 0 0
 colour 1 0 0 0
-colour 2 16659 26281 1
-shift 1 2 8 0 6961
-shift 2 2 -8 0 2917
-shift 3 2 0 8 3399
-shift 4 2 0 -8 3382
+colour 2 16998 26639 1
+shift 1 2 8 0 7052
+shift 2 2 -8 0 2995
+shift 3 2 0 8 3482
+shift 4 2 0 -8 3469
 colour 3 0 0 0
 colour 4 0 0 1
 colour 5 0 0 0
@@ -85,32 +85,31 @@ shift 1 7 8 0 439
 shift 2 7 -8 0 392
 shift 3 7 0 8 356
 shift 4 7 0 -8 931
-colour 8 9440 16204 0
-shift 1 8 8 0 1437
-shift 2 8 -8 0 1488
-shift 3 8 0 8 1002
-shift 4 8 0 -8 5513
-colour 9 9654 18264 0
-shift 1 9 8 0 1531
-shift 2 9 -8 0 4754
-shift 3 9 0 8 633
-shift 4 9 0 -8 2736
+colour 8 9452 16221 0
+shift 1 8 8 0 1440
+shift 2 8 -8 0 1492
+shift 3 8 0 8 1004
+shift 4 8 0 -8 5516
+colour 9 9681 18314 0
+shift 1 9 8 0 1541
+shift 2 9 -8 0 4758
+shift 3 9 0 8 640
+shift 4 9 0 -8 2742
 colour 10 0 0 0
 colour 11 0 0 205
 colour 12 0 0 0
-colour 13 1699 4098 0
+colour 13 1701 4101 0
 shift 1 13 8 0 314
 shift 2 13 -8 0 366
-shift 3 13 0 8 137
-shift 4 13 0 -8 882
-colour 14 68835 0 0
-shift 1 14 -8 0 16645
-shift 2 14 8 0 15134
-shift 3 14 0 -8 10913
-shift 4 14 0 8 26143
+shift 3 13 0 8 138
+shift 4 13 0 -8 883
+colour 14 69263 0 0
+shift 1 14 -8 0 16775
+shift 2 14 8 0 15234
+shift 3 14 0 -8 11009
+shift 4 14 0 8 26245
 colour 15 0 0 0
-onto 68802 207 2
-widened 2
+onto 69230 207 2
 kind 12359 1 1
 kind 64628 1 0
 kind 1055 1 0
