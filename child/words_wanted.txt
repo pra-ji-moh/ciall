@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-28 01:30
+# the edge of the child's language, 2026-12-28 10:19
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           70 | near | 312
-#   number          91 | size, many | 0
+#   space           96 | near | 559
+#   number          161 | size, many | 0
 #   body            0 | - | 0
-#   time            44 | - | 0
-#   pattern         51 | line | 0
-#   others          11 | follow, appears | 31
-#   transformation  0 | becomes-size, merge-split | 230
+#   time            59 | - | 0
+#   pattern         74 | line | 0
+#   others          15 | follow, appears | 62
+#   transformation  0 | becomes-size, merge-split | 398
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 2 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
 follow	suggested 28 times (library); I have no word to test it with
-line	accounts for 51 cases in study, but cannot be held in play yet
-many	accounts for 62 cases in study, but cannot be held in play yet
+line	accounts for 74 cases in study, but cannot be held in play yet
+many	accounts for 108 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 57 cases in study, but cannot be held in play yet
-size	accounts for 29 cases in study, but cannot be held in play yet
+near	accounts for 78 cases in study, but cannot be held in play yet
+size	accounts for 53 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	273 cases
-unreached:size	209 cases
-unreached:moved	39 cases
-unreached:gone	31 cases
-unreached:other	14 cases
-unreached:colour	7 cases
+unreached:stayed	461 cases
+unreached:size	383 cases
+unreached:moved	98 cases
+unreached:gone	62 cases
+unreached:colour	8 cases
+unreached:other	7 cases
