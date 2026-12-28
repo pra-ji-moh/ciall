@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-28 10:19
+# the edge of the child's language, 2026-12-28 21:20
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           96 | near | 559
-#   number          161 | size, many | 0
+#   space           105 | near | 637
+#   number          154 | size, many | 0
 #   body            0 | - | 0
-#   time            59 | - | 0
-#   pattern         74 | line | 0
-#   others          15 | follow, appears | 62
-#   transformation  0 | becomes-size, merge-split | 398
+#   time            58 | - | 0
+#   pattern         73 | line | 0
+#   others          17 | follow, appears | 76
+#   transformation  0 | becomes-size, merge-split | 445
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 2 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
 follow	suggested 28 times (library); I have no word to test it with
-line	accounts for 74 cases in study, but cannot be held in play yet
-many	accounts for 108 cases in study, but cannot be held in play yet
+line	accounts for 73 cases in study, but cannot be held in play yet
+many	accounts for 106 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 78 cases in study, but cannot be held in play yet
-size	accounts for 53 cases in study, but cannot be held in play yet
+near	accounts for 88 cases in study, but cannot be held in play yet
+size	accounts for 48 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	461 cases
-unreached:size	383 cases
-unreached:moved	98 cases
-unreached:gone	62 cases
-unreached:colour	8 cases
-unreached:other	7 cases
+unreached:stayed	517 cases
+unreached:size	429 cases
+unreached:moved	120 cases
+unreached:gone	76 cases
+unreached:colour	13 cases
+unreached:other	3 cases

@@ -1348,3 +1348,6 @@
   from version 74 (one of 11 still standing) it made version 210: SELF_SHIFT_SURE 2u->3u
   development games, two seeds averaged: 6.5 levels, 0.057% (its parent: 11.0, 0.786%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-28 21:26  (building itself: one generation)
+  from version 61 it made a version it had already made (SELF_KEEP_ACTS 40u->12u); it tries again next time
