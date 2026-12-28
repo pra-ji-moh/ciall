@@ -1,25 +1,25 @@
-# the edge of the child's language, 2026-12-27 21:00
+# the edge of the child's language, 2026-12-28 01:30
 # by kind of sense (cases accounted for, words wanted, cases nothing reaches):
-#   space           65 | near | 365
-#   number          104 | size, many | 0
+#   space           70 | near | 312
+#   number          91 | size, many | 0
 #   body            0 | - | 0
-#   time            47 | - | 0
+#   time            44 | - | 0
 #   pattern         51 | line | 0
-#   others          10 | follow, appears | 48
-#   transformation  0 | becomes-size, merge-split | 280
+#   others          11 | follow, appears | 31
+#   transformation  0 | becomes-size, merge-split | 230
 # words it wants: what study could use but play cannot, and what was suggested it cannot test
 appears	suggested 2 times (library); I have no word to test it with
 becomes-size	suggested 6 times (library); I have no word to test it with
 follow	suggested 28 times (library); I have no word to test it with
 line	accounts for 51 cases in study, but cannot be held in play yet
-many	accounts for 69 cases in study, but cannot be held in play yet
+many	accounts for 62 cases in study, but cannot be held in play yet
 merge-split	suggested 2 times (library); I have no word to test it with
-near	accounts for 51 cases in study, but cannot be held in play yet
-size	accounts for 35 cases in study, but cannot be held in play yet
+near	accounts for 57 cases in study, but cannot be held in play yet
+size	accounts for 29 cases in study, but cannot be held in play yet
 # cases no family reaches at all, by what happened in the last sighting
-unreached:stayed	334 cases
-unreached:size	274 cases
-unreached:gone	48 cases
-unreached:moved	31 cases
-unreached:colour	4 cases
-unreached:other	2 cases
+unreached:stayed	273 cases
+unreached:size	209 cases
+unreached:moved	39 cases
+unreached:gone	31 cases
+unreached:other	14 cases
+unreached:colour	7 cases

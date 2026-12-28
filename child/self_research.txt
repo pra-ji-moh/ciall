@@ -1340,3 +1340,6 @@
 
 2026-12-27 16:13  (building itself: one generation)
   from version 61 it made a version it had already made (combined 61 and 81); it tries again next time
+
+2026-12-28 01:37  (building itself: one generation)
+  from version 61 it made a version it had already made (SELF_OFF_RESTLESS 0->1); it tries again next time
