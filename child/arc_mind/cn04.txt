@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 238
+runs 239
 best 1
 mask 0 16 0
 mask 0 17 0
@@ -33,12 +33,30 @@ mask 0 44 0
 mask 0 45 0
 mask 0 46 0
 mask 0 47 0
-colour 0 51509 2036 1
-shift 1 0 -405 0 4
-shift 2 0 405 0 1
-shift 3 0 0 -405 5
-shift 4 0 0 432 1
-shift 5 0 162 567 1
+mask 50 23 0
+mask 50 24 0
+mask 50 25 0
+mask 50 26 0
+mask 50 27 0
+mask 50 28 0
+mask 51 23 0
+mask 51 24 0
+mask 51 25 0
+mask 51 26 0
+mask 51 27 0
+mask 51 28 0
+mask 52 23 0
+mask 52 24 0
+mask 52 25 0
+mask 52 26 0
+mask 52 27 0
+mask 52 28 0
+colour 0 51681 2062 1
+shift 1 0 -270 0 1
+shift 2 0 270 0 13
+shift 3 0 0 -486 1
+shift 4 0 0 270 4
+shift 5 0 -81 -135 1
 colour 1 0 0 0
 colour 2 0 0 0
 colour 3 0 0 0
@@ -46,37 +64,48 @@ colour 4 0 0 0
 colour 5 0 0 0
 colour 6 0 0 0
 colour 7 0 0 0
-colour 8 53975 6 0
-shift 1 8 -54 0 1207
-shift 2 8 54 0 1050
-shift 3 8 0 -54 1026
-shift 4 8 0 54 1919
-shift 5 8 -162 -108 1
-colour 9 0 22 0
-colour 10 48137 6390 2
-shift 1 10 459 0 4
-shift 2 10 -459 0 1
-shift 3 10 0 459 5
-shift 4 10 0 -486 1
-shift 5 10 0 -459 1
-colour 11 2 78 0
+colour 8 54139 6 0
+shift 1 8 -108 0 1
+shift 2 8 54 0 1
+shift 3 8 0 -108 2
+shift 4 8 0 108 2
+shift 5 8 54 0 1
+colour 9 0 32 0
+colour 10 48213 6394 3
+shift 1 10 486 0 1
+shift 2 10 -459 0 2
+shift 3 10 0 486 8
+shift 4 10 0 -459 5
+shift 5 10 459 0 1
+colour 11 2 106 0
 shift 2 11 54 0 1
 shift 4 11 27 -27 1
-colour 12 593 582 0
-shift 1 12 27 0 1
-shift 2 12 -27 0 3
-shift 3 12 0 -54 1
-shift 4 12 -27 -27 2
-shift 5 12 0 -27 1
+colour 12 670 618 1
+shift 1 12 378 0 1
+shift 2 12 -324 0 1
+shift 3 12 0 594 1
+shift 4 12 0 -378 1
+shift 5 12 0 324 1
 colour 13 0 0 0
-colour 14 183 914 0
+colour 14 183 930 0
 shift 1 14 27 0 1
 shift 2 14 -27 0 1
 shift 3 14 0 27 1
 shift 4 14 0 -27 1
 shift 5 14 -135 -27 1
-colour 15 0 3 0
-onto 7658 2 1
+colour 15 0 19 0
+onto 7698 3 1
+family-here ONTO+ONTO 1
+family ONTO+ONTO_R 1
+family-here ONTO+ACT 1
+family-here ONTO+TOUCH 1
+family-here ONTO+BODYAT 1
+family-here ONTO+ALIGN 1
+family ONTO_R+ACT 1
+family ONTO_R+TOUCH 1
+family ONTO_R+BODYAT 1
+family ONTO_R+ALIGN 1
+widened 1
 kind 11309 1 1
 kind 5359 1 1
 kind 536870917 1 1
@@ -116,6 +145,7 @@ kind 8333 1 1
 kind 2383 1 1
 kind 536870916 1 1
 kind 8513 1 1
+kind 8480 1 0
 kind 5297 1 1
 kind 8239 1 1
 kind 5264 1 1
@@ -125,6 +155,7 @@ kind 5165 1 1
 kind 8282 1 1
 kind 11503 1 1
 kind 5307 1 0
+kind 14620 1 0
 kind 30725 1 0
 kind 5345 1 1
 kind 8287 1 1
@@ -145,6 +176,7 @@ kind 14465 1 1
 kind 2177 1 1
 kind 2144 1 1
 kind 5261 1 1
+kind 11599 1 0
 kind 5403 1 0
 kind 5441 1 1
 kind 8383 1 1

@@ -1,6 +1,7 @@
 game	cases	unexplained	difficulty_bits	newly_playable	practice_runs
-re86	124	107	470.1	5	2
-tr87	91	64	319.9	8	2
-g50t	57	47	193.5	1	2
-ar25	19	15	92.4	1	1
-ls20	4	4	11.2	0	0
+re86	126	109	471.0	5	2
+tr87	138	109	457.8	10	2
+cn04	91	87	302.3	0	0
+ar25	56	48	241.6	4	1
+g50t	56	45	190.9	2	1
+lp85	44	34	174.9	6	1
