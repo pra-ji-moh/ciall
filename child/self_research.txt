@@ -1351,3 +1351,8 @@
 
 2026-12-28 21:26  (building itself: one generation)
   from version 61 it made a version it had already made (SELF_KEEP_ACTS 40u->12u); it tries again next time
+
+2026-12-29 13:09  (building itself: one generation)
+  from version 76 (one of 11 still standing) it made version 211: SELF_KEEP_ACTS 40u->24u; SELF_TICK_MAX 16u->4u; SELF_OFF_REDRAW 0->1
+  development games, two seeds averaged: 3.5 levels, 0.359% (its parent: 11.0, 0.786%)
+  kept in the archive (a dead end, beaten by another); the child in use stays as it is
