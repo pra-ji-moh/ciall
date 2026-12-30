@@ -1361,3 +1361,6 @@
   from version 78 (one of 11 still standing) it made version 212: SELF_FRESH_STARTS 1u->6u; SELF_MATCH_WEIGHT 8.0->4.0; SELF_OFF_RECALL 0->1
   development games, two seeds averaged: 3.0 levels, 0.105% (its parent: 13.5, 0.717%)
   kept in the archive (a dead end, beaten by another); the child in use stays as it is
+
+2026-12-30 02:44  (building itself: one generation)
+  from version 73 it made a version it had already made (combined 73 and 80); it tries again next time
