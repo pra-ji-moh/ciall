@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 234
+runs 235
 best 1
 mask 10 31 0
 mask 10 34 0
@@ -112,6 +112,7 @@ colour 13 0 0 0
 colour 14 0 0 0
 colour 15 0 0 0
 onto 0 0 1
+widened 2
 kind 2171 1 0
 kind 7213 1 0
 kind 2559 1 0
