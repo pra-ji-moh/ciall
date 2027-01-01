@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 252
+runs 253
 best 1
 mask 6 11 0
 mask 6 12 0
@@ -1753,45 +1753,45 @@ mask 53 60 0
 mask 53 61 0
 mask 53 62 0
 mask 53 63 0
-colour 0 39860 2 0
-shift 1 0 -72 0 20819
-shift 2 0 72 0 14915
-shift 7 0 72 0 2
-colour 1 28478 8 0
-shift 1 1 -6 0 70
-shift 2 1 6 0 48
-shift 7 1 6 0 2
-colour 2 28445 8 0
-shift 1 2 18 0 70
-shift 2 2 -18 0 48
-shift 7 2 -18 0 2
-colour 3 20651 38262 0
-shift 1 3 48 0 11253
-shift 2 3 -48 0 8026
-shift 7 3 -48 0 1
-colour 4 5015 39075 0
-shift 1 4 504 0 1
-shift 2 4 -504 0 3
+colour 0 40020 2 0
+shift 1 0 -72 0 20908
+shift 2 0 72 0 14966
+shift 7 0 -72 0 1
+colour 1 28614 8 0
+shift 1 1 -6 0 58
+shift 2 1 6 0 38
+shift 7 1 -6 0 1
+colour 2 28581 8 0
+shift 1 2 18 0 58
+shift 2 2 -18 0 38
+shift 7 2 18 0 1
+colour 3 20745 38415 0
+shift 1 3 48 0 11308
+shift 2 3 -48 0 8057
+shift 7 3 -48 0 6
+colour 4 5040 39231 0
+shift 1 4 216 0 1
+shift 2 4 -288 0 2
 shift 3 4 0 48 70
 shift 4 4 0 -48 16
-shift 7 4 504 0 1
-colour 5 20681 39054 0
-shift 1 5 144 0 11283
-shift 2 5 -144 0 8026
-shift 7 5 -144 0 1
-colour 6 39860 39055 0
-shift 1 6 -132 0 20819
-shift 2 6 132 0 14915
-shift 7 6 132 0 2
+shift 7 4 -288 0 1
+colour 5 20775 39210 0
+shift 1 5 144 0 11338
+shift 2 5 -144 0 8057
+shift 7 5 -144 0 6
+colour 6 40020 39211 0
+shift 1 6 -132 0 20908
+shift 2 6 132 0 14966
+shift 7 6 -132 0 1
 colour 7 0 0 0
-colour 8 1762 4 0
-shift 1 8 -96 0 330
-shift 2 8 96 0 297
-shift 3 8 0 -96 422
+colour 8 1768 4 0
+shift 1 8 -96 0 333
+shift 2 8 96 0 298
+shift 3 8 0 -96 424
 shift 4 8 0 96 300
 shift 7 8 96 0 1
-colour 9 2039 4 0
-shift 1 9 -96 0 296
+colour 9 2041 4 0
+shift 1 9 -96 0 298
 shift 2 9 96 0 230
 shift 3 9 0 -96 296
 shift 4 9 0 96 274
@@ -1803,14 +1803,14 @@ shift 3 12 0 -96 7
 shift 4 12 0 96 3
 shift 7 12 0 96 1
 colour 13 0 0 0
-colour 14 3882 0 0
-shift 1 14 -96 0 211
+colour 14 3886 0 0
+shift 1 14 -96 0 214
 shift 2 14 96 0 158
-shift 3 14 0 -96 209
+shift 3 14 0 -96 210
 shift 4 14 0 96 141
 shift 7 14 0 96 2
 colour 15 0 0 0
-onto 39075 0 3
+onto 39231 0 3
 family-here ACT+TOUCH 1
 family-here ACT+ALIGN 1
 family-here TOUCH+BODYAT 1
