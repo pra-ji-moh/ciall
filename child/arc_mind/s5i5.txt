@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 236
+runs 237
 best 1
 mask 10 31 0
 mask 10 34 0
@@ -165,6 +165,7 @@ kind 4140 1 0
 kind 2220 1 0
 kind 1071 1 0
 kind 13359 1 0
+kind 9263 1 0
 kind 2367 1 0
 kind 2268 1 0
 kind 2093 1 1
@@ -183,5 +184,6 @@ kind 12387 1 0
 kind 2095 1 1
 kind 10287 1 0
 kind 22575 1 0
+kind 6191 1 0
 kind 2204 1 0
 route 0 4 27032 25958 26968 27416
