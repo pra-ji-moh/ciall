@@ -1388,3 +1388,6 @@
 
 2027-01-01 03:53  (building itself: one generation)
   from version 74 it made a version it had already made (combined 74 and 71); it tries again next time
+
+2027-01-01 12:26  (building itself: one generation)
+  from version 76 it made a version it had already made (SELF_SHIFT_SURE 2u->1u); it tries again next time

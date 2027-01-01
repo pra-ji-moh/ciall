@@ -1,5 +1,5 @@
 ciall-explorer-mind 1
-runs 252
+runs 253
 best 2
 mask 7 21 0
 mask 7 22 0
@@ -60,9 +60,6 @@ mask 22 31 0
 mask 22 32 0
 mask 22 33 0
 mask 22 34 0
-mask 34 27 0
-mask 34 28 0
-mask 34 29 0
 mask 34 30 0
 mask 34 31 0
 mask 34 32 0
@@ -70,8 +67,6 @@ mask 34 33 0
 mask 34 34 0
 mask 34 35 0
 mask 34 36 0
-mask 35 28 0
-mask 35 29 0
 mask 35 30 0
 mask 35 31 0
 mask 35 32 0
@@ -82,7 +77,6 @@ mask 36 12 0
 mask 36 13 0
 mask 36 14 0
 mask 36 15 0
-mask 36 29 0
 mask 36 30 0
 mask 36 31 0
 mask 36 32 0
